@@ -1,0 +1,31 @@
+{
+  "case_id": "C01",
+  "input": "术语积累成果｜提交表评审（既有词库核对）",
+  "input_path": "/Users/dp/Documents/ds/agent-workbench/works/product-m2612/writing/challenge-4ca18f1d/attempts/att-fba65f5622/candidate/public-task/cases/C01/input.json",
+  "started_at": "2026-12-16T19:12:37+00:00",
+  "completed_at": "2026-12-16T19:12:37+00:00",
+  "steps": [
+    "读取既有词库 7 行（legacy-v1）",
+    "核对 T1（比表面积 / specific surface area）→ 修订 definition,evidence_ids",
+    "核对 T2（孔容 / pore volume）→ 修订 definition",
+    "合并重复词形 T3 → T2",
+    "核对 T4（孔径分布 / pore size distribution）→ 修订 definition",
+    "核对 T5（吸附等温线 / adsorption isotherm）→ 修订 definition",
+    "核对 T6（滞后回环 / hysteresis loop）→ 修订 definition,usage_boundary,evidence_ids",
+    "核对 T7（微孔 / micropore）→ 修订 definition,usage_boundary,evidence_ids"
+  ],
+  "tools": [
+    "scripts/terminology_audit.py（纯标准库，离线）"
+  ],
+  "sources_read": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08"
+  ],
+  "unfinished": []
+}

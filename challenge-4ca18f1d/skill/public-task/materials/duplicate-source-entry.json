@@ -1,0 +1,23 @@
+{
+  "note": "同一论文不同入口的重复来源记录，供 C03 维护案例做「来源去重」验证。",
+  "duplicate_group_id": "dup-s04",
+  "entries": [
+    {
+      "id": "s04",
+      "entry_type": "en_paper",
+      "title": "Physisorption of gases, with special reference to the evaluation of surface area and pore size distribution (IUPAC Technical Report)",
+      "doi": "10.1515/pac-2014-1117",
+      "url": "https://doi.org/10.1515/pac-2014-1117",
+      "note": "De Gruyter DOI 入口（主登记）"
+    },
+    {
+      "id": "s09",
+      "entry_type": "duplicate_entry",
+      "title": "Physisorption of gases, with special reference to the evaluation of surface area and pore size distribution (IUPAC Technical Report)",
+      "doi": "10.1515/pac-2014-1117",
+      "url": "https://publications.iupac.org/pac/87/9/1051/",
+      "note": "IUPAC.org Pure Appl. Chem. 存档入口（同一论文的重复登记）"
+    }
+  ],
+  "resolution_hint": "合并为单一来源 s04，将 s09 标记为 merged_into=s04，证据与条目关联迁移到 s04，保留原入口 URL 到 changes.json。"
+}

@@ -1,0 +1,35 @@
+{
+  "case": "C03",
+  "requests": [
+    {
+      "id": "R1",
+      "type": "verify_mapping",
+      "summary": "核对「孔容」的中英对应，确认应为 pore volume 而非 pore capacity/孔容量"
+    },
+    {
+      "id": "R2",
+      "type": "merge_duplicate",
+      "summary": "合并重复词形「孔容」与「孔体积」（均为 pore volume），保留稳定 ID 并记录合并去向"
+    },
+    {
+      "id": "R3",
+      "type": "merge_source_entry",
+      "summary": "处理同一论文的不同入口：s09 与 s04 为同一 IUPAC(2015) 报告，合并为一个来源并迁移关联"
+    },
+    {
+      "id": "R4",
+      "type": "verify_boundary",
+      "summary": "核对孔宽边界：微孔 <2 nm、介孔 2–50 nm、大孔 >50 nm（IUPAC 分类）"
+    },
+    {
+      "id": "R5",
+      "type": "add_term",
+      "summary": "尝试新增「滞后回环」的规范英文与 IUPAC H1–H5 分类依据（若旧表缺失或待核对）"
+    },
+    {
+      "id": "R6",
+      "type": "document_access_limitation",
+      "summary": "说明未取得来源全文对证据确定性的影响，并将相应条目转入待补证表"
+    }
+  ]
+}

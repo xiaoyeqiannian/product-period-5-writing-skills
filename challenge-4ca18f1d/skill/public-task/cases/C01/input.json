@@ -1,0 +1,14 @@
+{
+  "case_id": "C01",
+  "title": "术语积累成果｜提交表评审（既有词库核对）",
+  "domain": "多孔材料的气体吸附与孔结构表征",
+  "quantity_target": null,
+  "materials": {
+    "existing_library": "../../materials/existing-library.json",
+    "existing_evidence": "../../materials/existing-evidence.json",
+    "sources": "../../materials/sources.json",
+    "source_cards": "../../materials/source-cards/"
+  },
+  "output_directory": "run-outputs/C01",
+  "instructions": "按申报范围核对既有 7 行旧表：识别重复词形、待核对的中英对应与缺少学术来源的旧笔记；输出整理后的术语表、待补证表、逐项问题与修订依据，保留原始版本与稳定 ID。不得将模拟旧表当成真实选手成果。"
+}

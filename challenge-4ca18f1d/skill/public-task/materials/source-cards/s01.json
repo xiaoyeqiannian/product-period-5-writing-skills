@@ -1,0 +1,18 @@
+{
+  "id": "s01",
+  "entry_type": "en_paper",
+  "title": "Adsorption of Gases in Multimolecular Layers",
+  "authors": "Brunauer, S.; Emmett, P. H.; Teller, E.",
+  "venue": "Journal of the American Chemical Society",
+  "year": 1938,
+  "volume": "60",
+  "issue": "2",
+  "pages": "309-319",
+  "doi": "10.1021/ja01269a023",
+  "license_note": "论文版权归权利人与出版方；题录与方程公开，全文不随包分发。",
+  "excerpt_kind": "equation",
+  "excerpt": "BET 多层吸附方程（线性形式，常用相对压力区间约 p/p0 = 0.05–0.35）：1 / [ V · ( (p0/p) − 1 ) ] = 1 / ( Vm · C ) + ( (C − 1) / (Vm · C) ) · (p/p0)；由单层饱和吸附量 Vm 与常数 C 换算比表面积。",
+  "locator": "论文正文（BET 方程推导与线性化部分）；题录见 J. Am. Chem. Soc. 1938, 60(2), 309–319",
+  "reading_scope": "题录 + 公开摘要（DOI 10.1021/ja01269a023 可核验）；全文未取得，方程按学界定名复述而非逐字引文",
+  "full_text_status": "not_obtained"
+}

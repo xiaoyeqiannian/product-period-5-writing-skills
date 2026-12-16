@@ -1,0 +1,16 @@
+{
+  "case_id": "C03",
+  "title": "证据与维护能力｜来源核查与更新",
+  "domain": "多孔材料的气体吸附与孔结构表征",
+  "quantity_target": null,
+  "materials": {
+    "existing_library": "../../materials/existing-library.json",
+    "existing_evidence": "../../materials/existing-evidence.json",
+    "change_requests": "../../materials/change-requests.json",
+    "duplicate_source_entry": "../../materials/duplicate-source-entry.json",
+    "sources": "../../materials/sources.json",
+    "source_cards": "../../materials/source-cards/"
+  },
+  "output_directory": "run-outputs/C03",
+  "instructions": "在旧表上完成有记录的补证、修订与扩充：核对孔容对应、合并重复词形、处理同一论文不同入口、核对孔宽边界、尝试新增回滞环、说明未取得全文的影响。保留原始版本与稳定 ID，输出新版本、待补证项及 changes.json，记录合并去向与修改前后值。不得编造引文或静默删除条目。"
+}

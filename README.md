@@ -1,0 +1,11 @@
+# Bohr Product 第 5 期（edition=2026-12）· 学术写作赛道 Skill 作品集
+
+本仓库收录「玻尔 AI 产品挑战赛」2026-12 月赛（第 5 期）学术写作（writing）赛道的参赛 Skill 作品。
+
+## 作品目录
+
+- [challenge-4ca18f1d](./challenge-4ca18f1d) —— 专业领域中英术语库建设（多孔材料气体吸附与孔结构表征）
+  - 入口：[SKILL.md](./challenge-4ca18f1d/skill/SKILL.md)
+  - 提交说明：[SUBMISSION.md](./challenge-4ca18f1d/skill/SUBMISSION.md)
+
+每个目录即该题的一次正式提交（Skill 包），与平台提交的 `/app/output` 内容一致。

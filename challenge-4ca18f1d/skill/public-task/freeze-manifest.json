@@ -1,0 +1,109 @@
+{
+  "domain": "多孔材料的气体吸附与孔结构表征",
+  "sub_direction": "氮气物理吸附法测定比表面积与孔径分布",
+  "frozen_at": "2026-12-15T17:04:01+00:00",
+  "frozen_by": "role-898cb93e6e (work-29e9b2c5a7)",
+  "structure_note": "保留 C01–C03 业务结构；官方参考材料未对齐（wenyon 401），本任务为选手自冻结领域，来源为 8 篇真实公开文献/标准 + 1 同论文不同入口。",
+  "cases": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "d8b1efd3de8f633093e6f7ec27be6a663a593fdbb1d3bf08f528ad15056b6218",
+      "bytes": 1145
+    },
+    {
+      "path": "output-requirements.md",
+      "sha256": "3cbf913fba7ce75ed72237155475acae957bc5292206884e1ea4024962d14fbe",
+      "bytes": 1634
+    },
+    {
+      "path": "materials/brief.json",
+      "sha256": "9b5eb26d4bfe295a9024c879fc759aab2baa179f5af8a8f3df484d3fae7fc9bb",
+      "bytes": 1042
+    },
+    {
+      "path": "materials/change-requests.json",
+      "sha256": "20d18f74264a29460a949e3961a1f01d9fa8310a2c08e9fbaca93e2f1460e985",
+      "bytes": 1154
+    },
+    {
+      "path": "materials/duplicate-source-entry.json",
+      "sha256": "5c5b9588950ad5ceba242bbd2629b05952e194c0383156a42bd6faf10c5df583",
+      "bytes": 1104
+    },
+    {
+      "path": "materials/existing-evidence.json",
+      "sha256": "dcc65bbc232c14d964ecfcd93052aae4a858b0c91994f43ff53232f3ad8fe912",
+      "bytes": 1079
+    },
+    {
+      "path": "materials/existing-library.json",
+      "sha256": "f28e0b748e0b905264efe26c98a3b421b3d2b2f277de65b85c5419cbdab9af12",
+      "bytes": 3210
+    },
+    {
+      "path": "materials/sources.json",
+      "sha256": "65aad2d5279ae06f8ead30481008cb523b0cf988b9165115ffe982e718f36e99",
+      "bytes": 2928
+    },
+    {
+      "path": "materials/source-cards/s01.json",
+      "sha256": "65be455993c1d27af4e707b5e6076ce679fd9cfaecef14b60c4a5adc084f1d8d",
+      "bytes": 1025
+    },
+    {
+      "path": "materials/source-cards/s02.json",
+      "sha256": "723073a2cf7dbcfce758b393d9bba270d79cc5d0f654e32fc5c054274616e040",
+      "bytes": 1097
+    },
+    {
+      "path": "materials/source-cards/s03.json",
+      "sha256": "dd4d866a8327c8ceae0a69512f614652ca58b8a312a11aa3616db87652f0c627",
+      "bytes": 1172
+    },
+    {
+      "path": "materials/source-cards/s04.json",
+      "sha256": "1084a3f2411bceb674ceb85fabcc52f25d54811eac4629aac363a14c45367168",
+      "bytes": 1149
+    },
+    {
+      "path": "materials/source-cards/s05.json",
+      "sha256": "350c449cf31d742740512957f664b8102c357f3dcb1ba73ef413f12d387e7631",
+      "bytes": 988
+    },
+    {
+      "path": "materials/source-cards/s06.json",
+      "sha256": "33f4bc648bcb381717cd24439ae22e342db1b398fce7822efe8ab6841369e0b8",
+      "bytes": 980
+    },
+    {
+      "path": "materials/source-cards/s07.json",
+      "sha256": "18c4c4a5024f78f8f3bd791ed4a60768eac06adb2050d3920ada288fb2964e5f",
+      "bytes": 901
+    },
+    {
+      "path": "materials/source-cards/s08.json",
+      "sha256": "6edf80c14e579ae3c942f76d9c0035c1cc722c7ccc497dc8ff16079a5dc9e5d7",
+      "bytes": 945
+    },
+    {
+      "path": "cases/C01/input.json",
+      "sha256": "560ef4d729e7d9df185ee48ea6f374344ac2ca68ba870d329c4b51bdb00a6408",
+      "bytes": 780
+    },
+    {
+      "path": "cases/C02/input.json",
+      "sha256": "ba06b27c96605301f28fddaff31b64da90d4d5e7836f9817ac18932bbe18156f",
+      "bytes": 797
+    },
+    {
+      "path": "cases/C03/input.json",
+      "sha256": "5b7569b81ca83fb6caf49941956d8c30b00c86d713e7de7c76641f25b16ff4c9",
+      "bytes": 999
+    }
+  ]
+}

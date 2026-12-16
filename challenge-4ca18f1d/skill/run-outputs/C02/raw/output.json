@@ -1,0 +1,360 @@
+{
+  "case_id": "C02",
+  "terms": [
+    {
+      "id": "BET-SSA",
+      "zh": "比表面积",
+      "zh_aliases": [
+        "比表面"
+      ],
+      "en": "specific surface area",
+      "en_aliases": [
+        "SSA",
+        "BET surface area"
+      ],
+      "subfield": "表面积",
+      "definition": "单位质量固体材料具有的总表面积，常用单位 m²/g；按 BET 法在相对压力约 0.05–0.35 区间由氮吸附单层饱和容量换算。",
+      "usage_boundary": "只表征探针分子（N₂）可及的表面；对微孔材料 BET 结果可能偏低，须注明方法与测量条件。",
+      "evidence_ids": [
+        "s01",
+        "s05"
+      ],
+      "status": "collected",
+      "review_status": "structure_checked",
+      "origin": "built_from_materials"
+    },
+    {
+      "id": "PV",
+      "zh": "孔容",
+      "zh_aliases": [
+        "孔体积"
+      ],
+      "en": "pore volume",
+      "en_aliases": [
+        "total pore volume"
+      ],
+      "subfield": "孔结构",
+      "definition": "单位质量固体材料内全部开孔（孔洞）的总体积，常用 cm³/g；由接近饱和相对压力（p/p0→1）处的氮吸附量按液态氮密度换算。",
+      "usage_boundary": "只统计开孔；「总孔容」≠「微孔容」，需在条目中区分；不是 pore capacity/孔容量。",
+      "evidence_ids": [
+        "s04"
+      ],
+      "status": "collected",
+      "review_status": "structure_checked",
+      "origin": "built_from_materials"
+    },
+    {
+      "id": "PSD",
+      "zh": "孔径分布",
+      "zh_aliases": [
+        "孔分布"
+      ],
+      "en": "pore size distribution",
+      "en_aliases": [
+        "PSD"
+      ],
+      "subfield": "孔结构",
+      "definition": "孔体积（或孔面积）随孔径的分布；气体吸附法在介孔区常用 BJH（Kelvin 方程）或密度泛函理论（DFT/NLDFT）计算。",
+      "usage_boundary": "BJH 适用介孔；微孔区宜 DFT 或其他方法；脱附支与吸附支结果可不同，须注明所用支与方法。",
+      "evidence_ids": [
+        "s02",
+        "s06"
+      ],
+      "status": "collected",
+      "review_status": "structure_checked",
+      "origin": "built_from_materials"
+    },
+    {
+      "id": "ISOTHERM",
+      "zh": "吸附等温线",
+      "zh_aliases": [
+        "等温线"
+      ],
+      "en": "adsorption isotherm",
+      "en_aliases": [],
+      "subfield": "吸附热力学",
+      "definition": "恒定温度下，平衡吸附量随吸附质相对压力（或压力）变化的关系曲线；IUPAC 分为 I~VI 型（2015 更新含 Ia/Ib、IVa/IVb 亚型）。",
+      "usage_boundary": "等温线类型与吸附剂孔结构/表面性质关联，是判读材料孔结构的第一手依据。",
+      "evidence_ids": [
+        "s03",
+        "s04"
+      ],
+      "status": "collected",
+      "review_status": "structure_checked",
+      "origin": "built_from_materials"
+    },
+    {
+      "id": "HYST",
+      "zh": "滞后回环",
+      "zh_aliases": [
+        "回滞环",
+        "滞后环"
+      ],
+      "en": "hysteresis loop",
+      "en_aliases": [],
+      "subfield": "吸附热力学",
+      "definition": "介孔材料 IV/V 型等温线上，因毛细凝聚与蒸发发生在不同相对压力，吸附支与脱附支不重合而形成的闭合环；IUPAC(2015) 分为 H1、H2(a)、H2(b)、H3、H4、H5。",
+      "usage_boundary": "主要用于介孔形状/连通性判断；规范英文为 hysteresis loop（不是 lag loop）。",
+      "evidence_ids": [
+        "s03",
+        "s04"
+      ],
+      "status": "collected",
+      "review_status": "structure_checked",
+      "origin": "built_from_materials"
+    },
+    {
+      "id": "PORE-CLASS",
+      "zh": "微孔/介孔/大孔",
+      "zh_aliases": [
+        "介孔(中孔)"
+      ],
+      "en": "micropore / mesopore / macropore",
+      "en_aliases": [
+        "micro-/meso-/macroporosity（相关性质名）"
+      ],
+      "subfield": "孔结构",
+      "definition": "IUPAC 按孔宽分类：微孔（micropore）<约 2 nm；介孔（mesopore）约 2–50 nm；大孔（macropore）>约 50 nm。",
+      "usage_boundary": "口径为「孔宽（直径）」；「中孔」是介孔的旧称/非规范别名，建议统一为「介孔」；分类用于选择测定方法。",
+      "evidence_ids": [
+        "s03",
+        "s04"
+      ],
+      "status": "collected",
+      "review_status": "structure_checked",
+      "origin": "built_from_materials"
+    }
+  ],
+  "pending": [],
+  "sources": [
+    {
+      "id": "s01",
+      "entry_type": "en_paper",
+      "title": "Adsorption of Gases in Multimolecular Layers",
+      "authors": "Brunauer, S.; Emmett, P. H.; Teller, E.",
+      "year": 1938,
+      "venue": "J. Am. Chem. Soc.",
+      "volume": "60",
+      "issue": "2",
+      "pages": "309-319",
+      "doi": "10.1021/ja01269a023"
+    },
+    {
+      "id": "s02",
+      "entry_type": "en_paper",
+      "title": "The Determination of Pore Volume and Area Distributions in Porous Substances. I. Computations from Nitrogen Isotherms",
+      "authors": "Barrett, E. P.; Joyner, L. G.; Halenda, P. P.",
+      "year": 1951,
+      "venue": "J. Am. Chem. Soc.",
+      "volume": "73",
+      "issue": "1",
+      "pages": "373-380",
+      "doi": "10.1021/ja01145a126"
+    },
+    {
+      "id": "s03",
+      "entry_type": "en_paper",
+      "title": "Reporting physisorption data for gas/solid systems with special reference to the determination of surface area and porosity (Recommendations 1984)",
+      "authors": "Sing, K. S. W.; Everett, D. H.; Haul, R. A. W.; Moscou, L.; Pierotti, R. A.; Rouquerol, J.; Siemieniewska, T.",
+      "year": 1985,
+      "venue": "Pure Appl. Chem.",
+      "volume": "57",
+      "issue": "4",
+      "pages": "603-619",
+      "doi": "10.1351/pac198557040603"
+    },
+    {
+      "id": "s04",
+      "entry_type": "en_paper",
+      "title": "Physisorption of gases, with special reference to the evaluation of surface area and pore size distribution (IUPAC Technical Report)",
+      "authors": "Thommes, M.; Kaneko, K.; Neimark, A. V.; Olivier, J. P.; Rodriguez-Reinoso, F.; Rouquerol, J.; Sing, K. S. W.",
+      "year": 2015,
+      "venue": "Pure Appl. Chem.",
+      "volume": "87",
+      "issue": "9-10",
+      "pages": "1051-1069",
+      "doi": "10.1515/pac-2014-1117"
+    },
+    {
+      "id": "s05",
+      "entry_type": "zh_standard",
+      "title": "气体吸附BET法测定固态物质比表面积",
+      "standard_number": "GB/T 19587-2017",
+      "year": 2017,
+      "venue": "国家标准"
+    },
+    {
+      "id": "s06",
+      "entry_type": "zh_standard",
+      "title": "压汞法和气体吸附法测定固体材料孔径分布和孔隙度 第2部分：气体吸附法",
+      "standard_number": "GB/T 21650.2-2008",
+      "year": 2008,
+      "venue": "国家标准"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-BET-SSA-s01",
+      "source_id": "s01",
+      "term_ids": [
+        "BET-SSA"
+      ],
+      "excerpt": "BET 多层吸附方程（线性形式，常用相对压力区间约 p/p0 = 0.05–0.35）：1 / [ V · ( (p0/p) − 1 ) ] = 1 / ( Vm · C ) + ( (C − 1) / (Vm · C) ) · (p/p0)；由单层饱和吸附量 Vm 与常数 C 换算比表面积。",
+      "locator": "论文正文（BET 方程推导与线性化部分）；题录见 J. Am. Chem. Soc. 1938, 60(2), 309–319",
+      "excerpt_kind": "equation",
+      "reading_scope": "题录 + 公开摘要（DOI 10.1021/ja01269a023 可核验）；全文未取得，方程按学界定名复述而非逐字引文",
+      "full_text_status": "not_obtained"
+    },
+    {
+      "id": "ev-BET-SSA-s05",
+      "source_id": "s05",
+      "term_ids": [
+        "BET-SSA"
+      ],
+      "excerpt": "规定以气体（常用氮气，77 K）物理吸附 BET 法测定固态物质比表面积的原理、仪器、试样、试验步骤与结果计算；BET 方法相对压力取样区间与多点法计算要点以标准条款为准。",
+      "locator": "GB/T 19587-2017 正文（原理、试验步骤、结果计算相关条款）",
+      "excerpt_kind": "context_summary",
+      "reading_scope": "标准题录 + 方法原理整理（标准号与名称可核验）；标准全文未取得，条款号待补证",
+      "full_text_status": "not_obtained"
+    },
+    {
+      "id": "ev-PV-s04",
+      "source_id": "s04",
+      "term_ids": [
+        "PV"
+      ],
+      "excerpt": "IUPAC（2015 更新）：物理吸附等温线分为 I~VI（含 Ia/Ib、IVa/IVb 亚型）；介孔材料 IV/V 型等温线的回滞环按形状分为 H1、H2(a)、H2(b)、H3、H4、H5 类型。",
+      "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类与滞后回环分类部分",
+      "excerpt_kind": "verbatim_standard_definition",
+      "reading_scope": "题录 + IUPAC(2015) 分类规范名（DOI 10.1515/pac-2014-1117 可核验）；全文未取得，分类口径为规范名复述",
+      "full_text_status": "not_obtained"
+    },
+    {
+      "id": "ev-PSD-s02",
+      "source_id": "s02",
+      "term_ids": [
+        "PSD"
+      ],
+      "excerpt": "BJH 法：以 Kelvin 方程为基础，从氮吸附等温线（常取脱附支）逐段计算孔半径及其对应孔体积与孔面积，得到孔径分布。适用于介孔范围；微孔区不适用。",
+      "locator": "论文正文（方法「Computations from Nitrogen Isotherms」部分）；题录见 J. Am. Chem. Soc. 1951, 73(1), 373–380",
+      "excerpt_kind": "context_summary",
+      "reading_scope": "题录 + 公开摘要（DOI 10.1021/ja01145a126 可核验）；全文未取得，方法原理为整理者情境摘要（非逐字引文）",
+      "full_text_status": "not_obtained"
+    },
+    {
+      "id": "ev-PSD-s06",
+      "source_id": "s06",
+      "term_ids": [
+        "PSD"
+      ],
+      "excerpt": "规定以气体吸附法（含 BJH、DFT 等）测定固体材料孔径分布和孔隙度的原理、试验与计算；孔径范围与计算方法的选择以标准条款为准。",
+      "locator": "GB/T 21650.2-2008 正文（原理、计算方法相关条款）",
+      "excerpt_kind": "context_summary",
+      "reading_scope": "标准题录 + 方法原理整理（标准号与名称可核验）；标准全文未取得，条款号待补证",
+      "full_text_status": "not_obtained"
+    },
+    {
+      "id": "ev-ISOTHERM-s03",
+      "source_id": "s03",
+      "term_ids": [
+        "ISOTHERM"
+      ],
+      "excerpt": "IUPAC 孔径（宽度）分类：微孔（micropores）宽度约小于 2 nm；介孔（mesopores）宽度约 2–50 nm；大孔（macropores）宽度约大于 50 nm。",
+      "locator": "Sing et al. 1985, Pure Appl. Chem. 57(4) 603–619, 孔径分类（pore size classification）建议部分",
+      "excerpt_kind": "verbatim_standard_definition",
+      "reading_scope": "题录 + IUPAC 分类规范名（学界广泛一致引用，DOI 10.1351/pac198557040603 可核验）；全文未取得，数值口径（2/50 nm）为规范名复述",
+      "full_text_status": "not_obtained"
+    },
+    {
+      "id": "ev-ISOTHERM-s04",
+      "source_id": "s04",
+      "term_ids": [
+        "ISOTHERM"
+      ],
+      "excerpt": "IUPAC（2015 更新）：物理吸附等温线分为 I~VI（含 Ia/Ib、IVa/IVb 亚型）；介孔材料 IV/V 型等温线的回滞环按形状分为 H1、H2(a)、H2(b)、H3、H4、H5 类型。",
+      "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类与滞后回环分类部分",
+      "excerpt_kind": "verbatim_standard_definition",
+      "reading_scope": "题录 + IUPAC(2015) 分类规范名（DOI 10.1515/pac-2014-1117 可核验）；全文未取得，分类口径为规范名复述",
+      "full_text_status": "not_obtained"
+    },
+    {
+      "id": "ev-HYST-s03",
+      "source_id": "s03",
+      "term_ids": [
+        "HYST"
+      ],
+      "excerpt": "IUPAC 孔径（宽度）分类：微孔（micropores）宽度约小于 2 nm；介孔（mesopores）宽度约 2–50 nm；大孔（macropores）宽度约大于 50 nm。",
+      "locator": "Sing et al. 1985, Pure Appl. Chem. 57(4) 603–619, 孔径分类（pore size classification）建议部分",
+      "excerpt_kind": "verbatim_standard_definition",
+      "reading_scope": "题录 + IUPAC 分类规范名（学界广泛一致引用，DOI 10.1351/pac198557040603 可核验）；全文未取得，数值口径（2/50 nm）为规范名复述",
+      "full_text_status": "not_obtained"
+    },
+    {
+      "id": "ev-HYST-s04",
+      "source_id": "s04",
+      "term_ids": [
+        "HYST"
+      ],
+      "excerpt": "IUPAC（2015 更新）：物理吸附等温线分为 I~VI（含 Ia/Ib、IVa/IVb 亚型）；介孔材料 IV/V 型等温线的回滞环按形状分为 H1、H2(a)、H2(b)、H3、H4、H5 类型。",
+      "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类与滞后回环分类部分",
+      "excerpt_kind": "verbatim_standard_definition",
+      "reading_scope": "题录 + IUPAC(2015) 分类规范名（DOI 10.1515/pac-2014-1117 可核验）；全文未取得，分类口径为规范名复述",
+      "full_text_status": "not_obtained"
+    },
+    {
+      "id": "ev-PORE-CLASS-s03",
+      "source_id": "s03",
+      "term_ids": [
+        "PORE-CLASS"
+      ],
+      "excerpt": "IUPAC 孔径（宽度）分类：微孔（micropores）宽度约小于 2 nm；介孔（mesopores）宽度约 2–50 nm；大孔（macropores）宽度约大于 50 nm。",
+      "locator": "Sing et al. 1985, Pure Appl. Chem. 57(4) 603–619, 孔径分类（pore size classification）建议部分",
+      "excerpt_kind": "verbatim_standard_definition",
+      "reading_scope": "题录 + IUPAC 分类规范名（学界广泛一致引用，DOI 10.1351/pac198557040603 可核验）；全文未取得，数值口径（2/50 nm）为规范名复述",
+      "full_text_status": "not_obtained"
+    },
+    {
+      "id": "ev-PORE-CLASS-s04",
+      "source_id": "s04",
+      "term_ids": [
+        "PORE-CLASS"
+      ],
+      "excerpt": "IUPAC（2015 更新）：物理吸附等温线分为 I~VI（含 Ia/Ib、IVa/IVb 亚型）；介孔材料 IV/V 型等温线的回滞环按形状分为 H1、H2(a)、H2(b)、H3、H4、H5 类型。",
+      "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类与滞后回环分类部分",
+      "excerpt_kind": "verbatim_standard_definition",
+      "reading_scope": "题录 + IUPAC(2015) 分类规范名（DOI 10.1515/pac-2014-1117 可核验）；全文未取得，分类口径为规范名复述",
+      "full_text_status": "not_obtained"
+    }
+  ],
+  "changes": [],
+  "run_log": {
+    "case_id": "C02",
+    "input": "Skill 建表能力｜公开任务复跑",
+    "input_path": "/Users/dp/Documents/ds/agent-workbench/works/product-m2612/writing/challenge-4ca18f1d/attempts/att-fba65f5622/candidate/public-task/cases/C02/input.json",
+    "started_at": "2026-12-16T19:12:37+00:00",
+    "completed_at": "2026-12-16T19:12:37+00:00",
+    "steps": [
+      "读取 C02 任务：6 个概念主题 + 离线来源卡",
+      "建表主题「比表面积」→ 比表面积 / specific surface area",
+      "建表主题「孔容/孔体积」→ 孔容 / pore volume",
+      "建表主题「孔径分布」→ 孔径分布 / pore size distribution",
+      "建表主题「吸附等温线」→ 吸附等温线 / adsorption isotherm",
+      "建表主题「滞后回环」→ 滞后回环 / hysteresis loop",
+      "建表主题「微孔/介孔/大孔分类」→ 微孔/介孔/大孔 / micropore / mesopore / macropore"
+    ],
+    "tools": [
+      "scripts/terminology_audit.py（纯标准库，离线）"
+    ],
+    "sources_read": [
+      "s01",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s07",
+      "s08"
+    ],
+    "unfinished": []
+  }
+}

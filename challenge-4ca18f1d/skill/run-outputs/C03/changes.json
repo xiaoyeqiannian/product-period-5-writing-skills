@@ -1,0 +1,111 @@
+[
+  {
+    "request_id": "R2",
+    "type": "merge_duplicate",
+    "term_id": "T3",
+    "field": "entry",
+    "before": {
+      "zh": "孔体积",
+      "en": "pore volume"
+    },
+    "after": {
+      "merged_into": "T2"
+    },
+    "reason": "孔容/孔体积为同一概念（pore volume），合并并保留稳定 ID"
+  },
+  {
+    "request_id": "R1",
+    "type": "verify_mapping",
+    "term_id": "T2",
+    "field": "en",
+    "before": "pore volume（旧表，另有 pore capacity 混淆风险）",
+    "after": "pore volume（确认；不是 pore capacity/孔容量）",
+    "reason": "孔容规范英文为 pore volume"
+  },
+  {
+    "request_id": "R3",
+    "type": "merge_source_entry",
+    "field": "source",
+    "before": {
+      "id": "s09",
+      "url": "https://publications.iupac.org/pac/87/9/1051/"
+    },
+    "after": {
+      "merged_into": "s04",
+      "doi": "10.1515/pac-2014-1117"
+    },
+    "reason": "同一 IUPAC(2015) 报告经不同入口重复登记，合并为一个来源并迁移关联"
+  },
+  {
+    "request_id": "R4",
+    "type": "verify_boundary",
+    "term_id": "T7",
+    "field": "usage_boundary",
+    "before": "旧表未给边界（“很小的孔”）",
+    "after": "<2 nm / 2–50 nm />50 nm（IUPAC 分类）",
+    "reason": "微孔 <约 2 nm、介孔 约 2–50 nm、大孔 >约 50 nm"
+  },
+  {
+    "request_id": "R5",
+    "type": "add_term",
+    "term_id": "T6",
+    "field": "definition",
+    "before": "旧表 en 待核对（hysteresis loop?）",
+    "after": "hysteresis loop；IUPAC(2015) H1/H2(a)/H2(b)/H3/H4/H5",
+    "reason": "补齐滞后回环规范英文与 H1–H5 分类依据"
+  },
+  {
+    "request_id": "R6",
+    "type": "document_access_limitation",
+    "term_id": "T1",
+    "field": "reading_scope",
+    "before": "旧表未说明阅读范围",
+    "after": "s01: 全文未取得(equation); s05: 全文未取得(context_summary)",
+    "reason": "未取得来源全文，逐字短引文精确性受限，相关位置待补证"
+  },
+  {
+    "request_id": "R6",
+    "type": "document_access_limitation",
+    "term_id": "T2",
+    "field": "reading_scope",
+    "before": "旧表未说明阅读范围",
+    "after": "s04: 全文未取得(verbatim_standard_definition)",
+    "reason": "未取得来源全文，逐字短引文精确性受限，相关位置待补证"
+  },
+  {
+    "request_id": "R6",
+    "type": "document_access_limitation",
+    "term_id": "T4",
+    "field": "reading_scope",
+    "before": "旧表未说明阅读范围",
+    "after": "s02: 全文未取得(context_summary); s06: 全文未取得(context_summary)",
+    "reason": "未取得来源全文，逐字短引文精确性受限，相关位置待补证"
+  },
+  {
+    "request_id": "R6",
+    "type": "document_access_limitation",
+    "term_id": "T5",
+    "field": "reading_scope",
+    "before": "旧表未说明阅读范围",
+    "after": "s03: 全文未取得(verbatim_standard_definition); s04: 全文未取得(verbatim_standard_definition)",
+    "reason": "未取得来源全文，逐字短引文精确性受限，相关位置待补证"
+  },
+  {
+    "request_id": "R6",
+    "type": "document_access_limitation",
+    "term_id": "T6",
+    "field": "reading_scope",
+    "before": "旧表未说明阅读范围",
+    "after": "s03: 全文未取得(verbatim_standard_definition); s04: 全文未取得(verbatim_standard_definition)",
+    "reason": "未取得来源全文，逐字短引文精确性受限，相关位置待补证"
+  },
+  {
+    "request_id": "R6",
+    "type": "document_access_limitation",
+    "term_id": "T7",
+    "field": "reading_scope",
+    "before": "旧表未说明阅读范围",
+    "after": "s03: 全文未取得(verbatim_standard_definition); s04: 全文未取得(verbatim_standard_definition)",
+    "reason": "未取得来源全文，逐字短引文精确性受限，相关位置待补证"
+  }
+]

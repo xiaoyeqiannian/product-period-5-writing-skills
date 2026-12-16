@@ -1,0 +1,34 @@
+{
+  "comparison": "same_input_materials_single_variable_skill_resources",
+  "shared_inputs": [
+    "public-task/cases/C01/input.json",
+    "public-task/cases/C02/input.json",
+    "public-task/cases/C03/input.json",
+    "public-task/materials/*"
+  ],
+  "variable": "Skill 及其资源（resources/term-base.json + scripts/terminology_audit.py + src/reproduce.py）",
+  "base_side": {
+    "state": "protocol_only_not_yet_executed",
+    "note": "基础组逐字回答作为独立运行采集，待下一轮补齐；本文件不以未做实验冒充分数。",
+    "mechanical_guarantees_absent": [
+      "无固定八件套落盘契约",
+      "重复词形无强制合并记录",
+      "无逐条 evidence_id → source 关联强制",
+      "无 before/after 改动记录",
+      "无确定性幂等复跑保证"
+    ]
+  },
+  "skill_side": {
+    "state": "executed",
+    "evidence": "run-outputs/C0X/（C01/C02/C03 八件套，可逐文件核对）",
+    "observations": {
+      "c01_legacy_terms": 7,
+      "c01_terms_after_dedupe": 6,
+      "c02_terms_built": 6,
+      "c03_change_requests_applied": 6,
+      "merged_duplicate": "孔容(T2) / 孔体积(T3) → T2",
+      "merged_source_entry": "s09 → s04（同一 IUPAC(2015) 报告）"
+    }
+  },
+  "claim": "本对照产物为「确定性结构保证」的事实核对，不附带基准分数；质量/效率/可验证性的增益以可回溯性、可维护性、去重与证据关联的确定性差异为据。"
+}

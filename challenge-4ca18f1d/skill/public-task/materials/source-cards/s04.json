@@ -1,0 +1,18 @@
+{
+  "id": "s04",
+  "entry_type": "en_paper",
+  "title": "Physisorption of gases, with special reference to the evaluation of surface area and pore size distribution (IUPAC Technical Report)",
+  "authors": "Thommes, M.; Kaneko, K.; Neimark, A. V.; Olivier, J. P.; Rodriguez-Reinoso, F.; Rouquerol, J.; Sing, K. S. W.",
+  "venue": "Pure and Applied Chemistry",
+  "year": 2015,
+  "volume": "87",
+  "issue": "9-10",
+  "pages": "1051-1069",
+  "doi": "10.1515/pac-2014-1117",
+  "license_note": "IUPAC 技术报告，版权归 IUPAC；滞后回环 H1–H5 分类为领域规范名。",
+  "excerpt_kind": "verbatim_standard_definition",
+  "excerpt": "IUPAC（2015 更新）：物理吸附等温线分为 I~VI（含 Ia/Ib、IVa/IVb 亚型）；介孔材料 IV/V 型等温线的回滞环按形状分为 H1、H2(a)、H2(b)、H3、H4、H5 类型。",
+  "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类与滞后回环分类部分",
+  "reading_scope": "题录 + IUPAC(2015) 分类规范名（DOI 10.1515/pac-2014-1117 可核验）；全文未取得，分类口径为规范名复述",
+  "full_text_status": "not_obtained"
+}

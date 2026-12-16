@@ -1,0 +1,14 @@
+{
+  "case_id": "C02",
+  "title": "Skill 建表能力｜公开任务复跑",
+  "domain": "多孔材料的气体吸附与孔结构表征",
+  "sub_direction": "氮气物理吸附法测定比表面积与孔径分布",
+  "quantity_target": 6,
+  "materials": {
+    "brief": "../../materials/brief.json",
+    "sources": "../../materials/sources.json",
+    "source_cards": "../../materials/source-cards/"
+  },
+  "output_directory": "run-outputs/C02",
+  "instructions": "从随包离线材料（brief.json、sources.json、source-cards/）按 6 个概念主题建表：自行确定规范中文表达、英文对应、概念边界与证据关联；不提供现成中英答案表；离线建表不得声称完成联网检索；标明实际完成的搜集范围，无法确认的条目进入待补证表。"
+}

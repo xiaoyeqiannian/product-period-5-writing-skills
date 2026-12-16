@@ -1,0 +1,29 @@
+{
+  "note": "既有词库携带的原始证据（逐条与条目关联），供 C01 核对；缺少的证据项在核对时报告中体现。",
+  "evidence": [
+    {
+      "id": "e1",
+      "source_id": "s02",
+      "term_ref": "T4",
+      "excerpt": "以 Kelvin 方程为基础，从氮吸附等温线逐段计算孔半径及其孔体积与孔面积分布（BJH 法）。",
+      "locator": "J. Am. Chem. Soc. 1951, 73(1), 373–380，方法部分",
+      "excerpt_kind": "context_summary"
+    },
+    {
+      "id": "e2",
+      "source_id": "s04",
+      "term_ref": "T2",
+      "excerpt": "IUPAC(2015) 以相对压力接近 1 的吸附量换算总孔体积，并给出介孔孔径分布评估口径。",
+      "locator": "Pure Appl. Chem. 87(9–10), 1051–1069",
+      "excerpt_kind": "context_summary"
+    },
+    {
+      "id": "e3",
+      "source_id": "s03",
+      "term_ref": "T5",
+      "excerpt": "IUPAC 将物理吸附等温线分为 I~VI 型。",
+      "locator": "Pure Appl. Chem. 1985, 57(4), 603–619",
+      "excerpt_kind": "verbatim_standard_definition"
+    }
+  ]
+}

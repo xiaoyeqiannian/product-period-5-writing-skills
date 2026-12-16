@@ -1,0 +1,18 @@
+{
+  "id": "s02",
+  "entry_type": "en_paper",
+  "title": "The Determination of Pore Volume and Area Distributions in Porous Substances. I. Computations from Nitrogen Isotherms",
+  "authors": "Barrett, E. P.; Joyner, L. G.; Halenda, P. P.",
+  "venue": "Journal of the American Chemical Society",
+  "year": 1951,
+  "volume": "73",
+  "issue": "1",
+  "pages": "373-380",
+  "doi": "10.1021/ja01145a126",
+  "license_note": "论文版权归权利人与出版方；题录公开，全文不随包分发。",
+  "excerpt_kind": "context_summary",
+  "excerpt": "BJH 法：以 Kelvin 方程为基础，从氮吸附等温线（常取脱附支）逐段计算孔半径及其对应孔体积与孔面积，得到孔径分布。适用于介孔范围；微孔区不适用。",
+  "locator": "论文正文（方法「Computations from Nitrogen Isotherms」部分）；题录见 J. Am. Chem. Soc. 1951, 73(1), 373–380",
+  "reading_scope": "题录 + 公开摘要（DOI 10.1021/ja01145a126 可核验）；全文未取得，方法原理为整理者情境摘要（非逐字引文）",
+  "full_text_status": "not_obtained"
+}

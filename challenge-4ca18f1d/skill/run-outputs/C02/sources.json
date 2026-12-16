@@ -1,0 +1,66 @@
+[
+  {
+    "id": "s01",
+    "entry_type": "en_paper",
+    "title": "Adsorption of Gases in Multimolecular Layers",
+    "authors": "Brunauer, S.; Emmett, P. H.; Teller, E.",
+    "year": 1938,
+    "venue": "J. Am. Chem. Soc.",
+    "volume": "60",
+    "issue": "2",
+    "pages": "309-319",
+    "doi": "10.1021/ja01269a023"
+  },
+  {
+    "id": "s02",
+    "entry_type": "en_paper",
+    "title": "The Determination of Pore Volume and Area Distributions in Porous Substances. I. Computations from Nitrogen Isotherms",
+    "authors": "Barrett, E. P.; Joyner, L. G.; Halenda, P. P.",
+    "year": 1951,
+    "venue": "J. Am. Chem. Soc.",
+    "volume": "73",
+    "issue": "1",
+    "pages": "373-380",
+    "doi": "10.1021/ja01145a126"
+  },
+  {
+    "id": "s03",
+    "entry_type": "en_paper",
+    "title": "Reporting physisorption data for gas/solid systems with special reference to the determination of surface area and porosity (Recommendations 1984)",
+    "authors": "Sing, K. S. W.; Everett, D. H.; Haul, R. A. W.; Moscou, L.; Pierotti, R. A.; Rouquerol, J.; Siemieniewska, T.",
+    "year": 1985,
+    "venue": "Pure Appl. Chem.",
+    "volume": "57",
+    "issue": "4",
+    "pages": "603-619",
+    "doi": "10.1351/pac198557040603"
+  },
+  {
+    "id": "s04",
+    "entry_type": "en_paper",
+    "title": "Physisorption of gases, with special reference to the evaluation of surface area and pore size distribution (IUPAC Technical Report)",
+    "authors": "Thommes, M.; Kaneko, K.; Neimark, A. V.; Olivier, J. P.; Rodriguez-Reinoso, F.; Rouquerol, J.; Sing, K. S. W.",
+    "year": 2015,
+    "venue": "Pure Appl. Chem.",
+    "volume": "87",
+    "issue": "9-10",
+    "pages": "1051-1069",
+    "doi": "10.1515/pac-2014-1117"
+  },
+  {
+    "id": "s05",
+    "entry_type": "zh_standard",
+    "title": "气体吸附BET法测定固态物质比表面积",
+    "standard_number": "GB/T 19587-2017",
+    "year": 2017,
+    "venue": "国家标准"
+  },
+  {
+    "id": "s06",
+    "entry_type": "zh_standard",
+    "title": "压汞法和气体吸附法测定固体材料孔径分布和孔隙度 第2部分：气体吸附法",
+    "standard_number": "GB/T 21650.2-2008",
+    "year": 2008,
+    "venue": "国家标准"
+  }
+]

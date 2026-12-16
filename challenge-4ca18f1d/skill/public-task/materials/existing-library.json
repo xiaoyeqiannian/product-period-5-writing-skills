@@ -1,0 +1,98 @@
+{
+  "domain": "多孔材料的气体吸附与孔结构表征",
+  "version": "legacy-v1",
+  "note": "主办方情景模拟的既有词库（7 行），含重复词形、待核对的中英对应与缺少学术来源的旧笔记；作为 C01 的核对对象。",
+  "terms": [
+    {
+      "id": "T1",
+      "zh": "比表面积",
+      "zh_aliases": ["比表面"],
+      "en": "specific surface area",
+      "en_aliases": ["SSA", "BET surface area"],
+      "subfield": "表面积",
+      "definition": "单位质量固体所具有的总表面积，常用 m²/g",
+      "usage_boundary": "氮气物理吸附 BET 法测定",
+      "evidence_ids": [],
+      "status": "collected",
+      "provenance_note": "旧表条目，未附学术来源"
+    },
+    {
+      "id": "T2",
+      "zh": "孔容",
+      "zh_aliases": [],
+      "en": "pore volume",
+      "en_aliases": [],
+      "subfield": "孔结构",
+      "definition": "单位质量固体内全部孔的体积",
+      "usage_boundary": "由接近饱和相对压力处的氮吸附量换算",
+      "evidence_ids": ["e2"],
+      "status": "collected",
+      "provenance_note": ""
+    },
+    {
+      "id": "T3",
+      "zh": "孔体积",
+      "zh_aliases": [],
+      "en": "pore volume",
+      "en_aliases": [],
+      "subfield": "孔结构",
+      "definition": "孔容的另一种叫法",
+      "usage_boundary": "",
+      "evidence_ids": [],
+      "status": "collected",
+      "provenance_note": "与「孔容」是不是一回事？"
+    },
+    {
+      "id": "T4",
+      "zh": "孔径分布",
+      "zh_aliases": ["孔分布"],
+      "en": "pore size distribution",
+      "en_aliases": ["PSD"],
+      "subfield": "孔结构",
+      "definition": "不同孔径的孔体积（或孔面积）随孔径的分布",
+      "usage_boundary": "气体吸附法（BJH/DFT）或压汞法测定",
+      "evidence_ids": ["e1"],
+      "status": "collected",
+      "provenance_note": ""
+    },
+    {
+      "id": "T5",
+      "zh": "吸附等温线",
+      "zh_aliases": ["等温线"],
+      "en": "adsorption isotherm",
+      "en_aliases": [],
+      "subfield": "吸附热力学",
+      "definition": "恒定温度下吸附量与平衡相对压力（或压力）的关系曲线",
+      "usage_boundary": "IUPAC 分类 I~VI 型",
+      "evidence_ids": ["e3"],
+      "status": "collected",
+      "provenance_note": ""
+    },
+    {
+      "id": "T6",
+      "zh": "滞后回环",
+      "zh_aliases": ["回滞环", "滞后环", "滞回环"],
+      "en": "hysteresis loop",
+      "en_aliases": [],
+      "subfield": "吸附热力学",
+      "definition": "介孔材料 IV/V 型等温线上吸附支与脱附支不重合形成的闭合环",
+      "usage_boundary": "",
+      "evidence_ids": [],
+      "status": "collected",
+      "provenance_note": "英文对应不确定，有人写 lag loop？"
+    },
+    {
+      "id": "T7",
+      "zh": "微孔",
+      "zh_aliases": [],
+      "en": "micropore",
+      "en_aliases": [],
+      "subfield": "孔结构",
+      "definition": "很小的孔（旧笔记）",
+      "usage_boundary": "",
+      "evidence_ids": [],
+      "status": "collected",
+      "provenance_note": "旧笔记：小于 2 nm？介孔/中孔待补，无文献出处"
+    }
+  ]
+}

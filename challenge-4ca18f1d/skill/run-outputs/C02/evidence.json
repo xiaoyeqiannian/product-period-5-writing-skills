@@ -1,0 +1,134 @@
+[
+  {
+    "id": "ev-BET-SSA-s01",
+    "source_id": "s01",
+    "term_ids": [
+      "BET-SSA"
+    ],
+    "excerpt": "BET 多层吸附方程（线性形式，常用相对压力区间约 p/p0 = 0.05–0.35）：1 / [ V · ( (p0/p) − 1 ) ] = 1 / ( Vm · C ) + ( (C − 1) / (Vm · C) ) · (p/p0)；由单层饱和吸附量 Vm 与常数 C 换算比表面积。",
+    "locator": "论文正文（BET 方程推导与线性化部分）；题录见 J. Am. Chem. Soc. 1938, 60(2), 309–319",
+    "excerpt_kind": "equation",
+    "reading_scope": "题录 + 公开摘要（DOI 10.1021/ja01269a023 可核验）；全文未取得，方程按学界定名复述而非逐字引文",
+    "full_text_status": "not_obtained"
+  },
+  {
+    "id": "ev-BET-SSA-s05",
+    "source_id": "s05",
+    "term_ids": [
+      "BET-SSA"
+    ],
+    "excerpt": "规定以气体（常用氮气，77 K）物理吸附 BET 法测定固态物质比表面积的原理、仪器、试样、试验步骤与结果计算；BET 方法相对压力取样区间与多点法计算要点以标准条款为准。",
+    "locator": "GB/T 19587-2017 正文（原理、试验步骤、结果计算相关条款）",
+    "excerpt_kind": "context_summary",
+    "reading_scope": "标准题录 + 方法原理整理（标准号与名称可核验）；标准全文未取得，条款号待补证",
+    "full_text_status": "not_obtained"
+  },
+  {
+    "id": "ev-PV-s04",
+    "source_id": "s04",
+    "term_ids": [
+      "PV"
+    ],
+    "excerpt": "IUPAC（2015 更新）：物理吸附等温线分为 I~VI（含 Ia/Ib、IVa/IVb 亚型）；介孔材料 IV/V 型等温线的回滞环按形状分为 H1、H2(a)、H2(b)、H3、H4、H5 类型。",
+    "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类与滞后回环分类部分",
+    "excerpt_kind": "verbatim_standard_definition",
+    "reading_scope": "题录 + IUPAC(2015) 分类规范名（DOI 10.1515/pac-2014-1117 可核验）；全文未取得，分类口径为规范名复述",
+    "full_text_status": "not_obtained"
+  },
+  {
+    "id": "ev-PSD-s02",
+    "source_id": "s02",
+    "term_ids": [
+      "PSD"
+    ],
+    "excerpt": "BJH 法：以 Kelvin 方程为基础，从氮吸附等温线（常取脱附支）逐段计算孔半径及其对应孔体积与孔面积，得到孔径分布。适用于介孔范围；微孔区不适用。",
+    "locator": "论文正文（方法「Computations from Nitrogen Isotherms」部分）；题录见 J. Am. Chem. Soc. 1951, 73(1), 373–380",
+    "excerpt_kind": "context_summary",
+    "reading_scope": "题录 + 公开摘要（DOI 10.1021/ja01145a126 可核验）；全文未取得，方法原理为整理者情境摘要（非逐字引文）",
+    "full_text_status": "not_obtained"
+  },
+  {
+    "id": "ev-PSD-s06",
+    "source_id": "s06",
+    "term_ids": [
+      "PSD"
+    ],
+    "excerpt": "规定以气体吸附法（含 BJH、DFT 等）测定固体材料孔径分布和孔隙度的原理、试验与计算；孔径范围与计算方法的选择以标准条款为准。",
+    "locator": "GB/T 21650.2-2008 正文（原理、计算方法相关条款）",
+    "excerpt_kind": "context_summary",
+    "reading_scope": "标准题录 + 方法原理整理（标准号与名称可核验）；标准全文未取得，条款号待补证",
+    "full_text_status": "not_obtained"
+  },
+  {
+    "id": "ev-ISOTHERM-s03",
+    "source_id": "s03",
+    "term_ids": [
+      "ISOTHERM"
+    ],
+    "excerpt": "IUPAC 孔径（宽度）分类：微孔（micropores）宽度约小于 2 nm；介孔（mesopores）宽度约 2–50 nm；大孔（macropores）宽度约大于 50 nm。",
+    "locator": "Sing et al. 1985, Pure Appl. Chem. 57(4) 603–619, 孔径分类（pore size classification）建议部分",
+    "excerpt_kind": "verbatim_standard_definition",
+    "reading_scope": "题录 + IUPAC 分类规范名（学界广泛一致引用，DOI 10.1351/pac198557040603 可核验）；全文未取得，数值口径（2/50 nm）为规范名复述",
+    "full_text_status": "not_obtained"
+  },
+  {
+    "id": "ev-ISOTHERM-s04",
+    "source_id": "s04",
+    "term_ids": [
+      "ISOTHERM"
+    ],
+    "excerpt": "IUPAC（2015 更新）：物理吸附等温线分为 I~VI（含 Ia/Ib、IVa/IVb 亚型）；介孔材料 IV/V 型等温线的回滞环按形状分为 H1、H2(a)、H2(b)、H3、H4、H5 类型。",
+    "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类与滞后回环分类部分",
+    "excerpt_kind": "verbatim_standard_definition",
+    "reading_scope": "题录 + IUPAC(2015) 分类规范名（DOI 10.1515/pac-2014-1117 可核验）；全文未取得，分类口径为规范名复述",
+    "full_text_status": "not_obtained"
+  },
+  {
+    "id": "ev-HYST-s03",
+    "source_id": "s03",
+    "term_ids": [
+      "HYST"
+    ],
+    "excerpt": "IUPAC 孔径（宽度）分类：微孔（micropores）宽度约小于 2 nm；介孔（mesopores）宽度约 2–50 nm；大孔（macropores）宽度约大于 50 nm。",
+    "locator": "Sing et al. 1985, Pure Appl. Chem. 57(4) 603–619, 孔径分类（pore size classification）建议部分",
+    "excerpt_kind": "verbatim_standard_definition",
+    "reading_scope": "题录 + IUPAC 分类规范名（学界广泛一致引用，DOI 10.1351/pac198557040603 可核验）；全文未取得，数值口径（2/50 nm）为规范名复述",
+    "full_text_status": "not_obtained"
+  },
+  {
+    "id": "ev-HYST-s04",
+    "source_id": "s04",
+    "term_ids": [
+      "HYST"
+    ],
+    "excerpt": "IUPAC（2015 更新）：物理吸附等温线分为 I~VI（含 Ia/Ib、IVa/IVb 亚型）；介孔材料 IV/V 型等温线的回滞环按形状分为 H1、H2(a)、H2(b)、H3、H4、H5 类型。",
+    "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类与滞后回环分类部分",
+    "excerpt_kind": "verbatim_standard_definition",
+    "reading_scope": "题录 + IUPAC(2015) 分类规范名（DOI 10.1515/pac-2014-1117 可核验）；全文未取得，分类口径为规范名复述",
+    "full_text_status": "not_obtained"
+  },
+  {
+    "id": "ev-PORE-CLASS-s03",
+    "source_id": "s03",
+    "term_ids": [
+      "PORE-CLASS"
+    ],
+    "excerpt": "IUPAC 孔径（宽度）分类：微孔（micropores）宽度约小于 2 nm；介孔（mesopores）宽度约 2–50 nm；大孔（macropores）宽度约大于 50 nm。",
+    "locator": "Sing et al. 1985, Pure Appl. Chem. 57(4) 603–619, 孔径分类（pore size classification）建议部分",
+    "excerpt_kind": "verbatim_standard_definition",
+    "reading_scope": "题录 + IUPAC 分类规范名（学界广泛一致引用，DOI 10.1351/pac198557040603 可核验）；全文未取得，数值口径（2/50 nm）为规范名复述",
+    "full_text_status": "not_obtained"
+  },
+  {
+    "id": "ev-PORE-CLASS-s04",
+    "source_id": "s04",
+    "term_ids": [
+      "PORE-CLASS"
+    ],
+    "excerpt": "IUPAC（2015 更新）：物理吸附等温线分为 I~VI（含 Ia/Ib、IVa/IVb 亚型）；介孔材料 IV/V 型等温线的回滞环按形状分为 H1、H2(a)、H2(b)、H3、H4、H5 类型。",
+    "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类与滞后回环分类部分",
+    "excerpt_kind": "verbatim_standard_definition",
+    "reading_scope": "题录 + IUPAC(2015) 分类规范名（DOI 10.1515/pac-2014-1117 可核验）；全文未取得，分类口径为规范名复述",
+    "full_text_status": "not_obtained"
+  }
+]

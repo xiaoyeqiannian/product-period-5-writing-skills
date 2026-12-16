@@ -1,0 +1,38 @@
+[
+  {
+    "ref_id": "T1",
+    "zh": "比表面积",
+    "en": "specific surface area",
+    "reason": "access_limited：来源全文未取得，逐字条款/页次待核（概念本身为规范名，据此保留 collected）"
+  },
+  {
+    "ref_id": "T2",
+    "zh": "孔容",
+    "en": "pore volume",
+    "reason": "access_limited：来源全文未取得，逐字条款/页次待核（概念本身为规范名，据此保留 collected）"
+  },
+  {
+    "ref_id": "T4",
+    "zh": "孔径分布",
+    "en": "pore size distribution",
+    "reason": "access_limited：来源全文未取得，逐字条款/页次待核（概念本身为规范名，据此保留 collected）"
+  },
+  {
+    "ref_id": "T5",
+    "zh": "吸附等温线",
+    "en": "adsorption isotherm",
+    "reason": "access_limited：来源全文未取得，逐字条款/页次待核（概念本身为规范名，据此保留 collected）"
+  },
+  {
+    "ref_id": "T6",
+    "zh": "滞后回环",
+    "en": "hysteresis loop",
+    "reason": "access_limited：来源全文未取得，逐字条款/页次待核（概念本身为规范名，据此保留 collected）"
+  },
+  {
+    "ref_id": "T7",
+    "zh": "微孔/介孔/大孔",
+    "en": "micropore / mesopore / macropore",
+    "reason": "access_limited：来源全文未取得，逐字条款/页次待核（概念本身为规范名，据此保留 collected）"
+  }
+]

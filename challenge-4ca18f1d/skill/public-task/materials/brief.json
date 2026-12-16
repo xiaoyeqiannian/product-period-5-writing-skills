@@ -1,0 +1,21 @@
+{
+  "case": "C02",
+  "domain": "多孔材料的气体吸附与孔结构表征",
+  "sub_direction": "氮气物理吸附法测定比表面积与孔径分布",
+  "quantity_target": 6,
+  "concept_themes": [
+    {"theme_id": "th1", "theme": "比表面积", "hint_en": "specific surface area"},
+    {"theme_id": "th2", "theme": "孔容/孔体积", "hint_en": "pore volume"},
+    {"theme_id": "th3", "theme": "孔径分布", "hint_en": "pore size distribution"},
+    {"theme_id": "th4", "theme": "吸附等温线", "hint_en": "adsorption isotherm"},
+    {"theme_id": "th5", "theme": "滞后回环", "hint_en": "hysteresis loop"},
+    {"theme_id": "th6", "theme": "微孔/介孔/大孔分类", "hint_en": "micropore / mesopore / macropore"}
+  ],
+  "materials": ["sources.json", "source-cards/"],
+  "no_answer_table": true,
+  "constraints": [
+    "只使用随包分发的离线材料（sources.json 与 source-cards/），不得联网",
+    "不得为凑数量编造术语",
+    "逐条给出证据 ID、短摘录、位置与实际阅读范围"
+  ]
+}
