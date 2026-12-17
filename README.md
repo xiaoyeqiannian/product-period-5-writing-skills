@@ -7,5 +7,8 @@
 - [challenge-4ca18f1d](./challenge-4ca18f1d) —— 专业领域中英术语库建设（多孔材料气体吸附与孔结构表征）
   - 入口：[SKILL.md](./challenge-4ca18f1d/skill/SKILL.md)
   - 提交说明：[SUBMISSION.md](./challenge-4ca18f1d/skill/SUBMISSION.md)
+- [challenge-44dab433](./challenge-44dab433) —— 去除稿件中的冗余防御性表达（科研写作）
+  - 入口：[SKILL.md](./challenge-44dab433/skill/SKILL.md)
+  - 提交说明：[SUBMISSION.md](./challenge-44dab433/skill/SUBMISSION.md)
 
 每个目录即该题的一次正式提交（Skill 包），与平台提交的 `/app/output` 内容一致。
