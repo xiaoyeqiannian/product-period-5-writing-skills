@@ -1,9 +1,9 @@
 {
   "case_id": "C02",
   "input": "Skill 建表能力｜公开任务复跑",
-  "input_path": "/Users/dp/Documents/ds/agent-workbench/works/product-m2612/writing/challenge-4ca18f1d/attempts/att-fba65f5622/candidate/public-task/cases/C02/input.json",
-  "started_at": "2026-12-16T19:12:37+00:00",
-  "completed_at": "2026-12-16T19:12:37+00:00",
+  "input_path": "/Users/dp/Documents/ds/agent-workbench/works/product-m2612/writing/challenge-4ca18f1d/attempts/att-96bfa59c79/candidate/public-task/cases/C02/input.json",
+  "started_at": "2026-12-19T03:30:20+00:00",
+  "completed_at": "2026-12-19T03:30:20+00:00",
   "steps": [
     "读取 C02 任务：6 个概念主题 + 离线来源卡",
     "建表主题「比表面积」→ 比表面积 / specific surface area",

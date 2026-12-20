@@ -5,7 +5,7 @@
 - 读取维护请求 6 项 + 旧表 7 行
 - 执行 R2：合并重复词形
 - 执行 R1：核对孔容对应
-- 执行 R3：合并同一论文不同入口 s09 → s04
+- R3 s09 → s04，登记关系与DOI一致
 - 执行 R4：核对孔宽边界
 - 执行 R5：新增/补齐 滞后回环
 - 执行 R6：记录未取得全文的影响
@@ -20,7 +20,7 @@
 ## 修订/维护明细
 - R2(merge_duplicate)：孔容/孔体积为同一概念（pore volume），合并并保留稳定 ID
 - R1(verify_mapping)：孔容规范英文为 pore volume
-- R3(merge_source_entry)：同一 IUPAC(2015) 报告经不同入口重复登记，合并为一个来源并迁移关联
+- R3(merge_source_entry)：s09 → s04，登记关系与DOI一致
 - R4(verify_boundary)：微孔 <约 2 nm、介孔 约 2–50 nm、大孔 >约 50 nm
 - R5(add_term)：补齐滞后回环规范英文与 H1–H5 分类依据
 - R6(document_access_limitation)：未取得来源全文，逐字短引文精确性受限，相关位置待补证

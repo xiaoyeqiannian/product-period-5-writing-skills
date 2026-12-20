@@ -15,6 +15,7 @@ changes.json / run-log.json / summary.md，外加 raw/output.json（未修订原
 import datetime
 import json
 import os
+import re
 import sys
 
 UTC = datetime.timezone.utc
@@ -288,17 +289,42 @@ class Runner:
             })
         self.log("执行 R1：核对孔容对应")
 
-        # R3 来源去重：s09 -> s04
-        s09 = dup["entries"][1]
-        s04 = dup["entries"][0]
-        changes.append({
-            "request_id": "R3", "type": "merge_source_entry",
-            "field": "source",
-            "before": {"id": s09["id"], "url": s09["url"]},
-            "after": {"merged_into": s04["id"], "doi": s09["doi"]},
-            "reason": "同一 IUPAC(2015) 报告经不同入口重复登记，合并为一个来源并迁移关联",
-        })
-        self.log("执行 R3：合并同一论文不同入口 s09 → s04")
+        def doi(row):
+            return re.sub(r"^(?:https?://(?:dx\.)?doi\.org/|doi:\s*)", "",
+                          (row.get("doi") or "").strip().casefold())
+
+        entries = {x["id"]: x for x in dup["entries"]}
+        redirects = {}
+        for sid, item in entries.items():
+            registered = self.source_by_id.get(sid, {})
+            target = registered.get("duplicate_of")
+            if not target:
+                continue
+            primary = self.source_by_id[target]
+            main = entries.get(target, primary)
+            keys = {doi(x) for x in (primary, main, registered, item) if doi(x)}
+            same_title = " ".join(item.get("title", "").casefold().split())
+            matched = same_title and same_title == " ".join(main.get("title", "").casefold().split())
+            change = dict(request_id="R3", field="source", before=dict(item))
+            if len(keys) == 1 and (doi(item) or matched) and (doi(primary) or doi(main)):
+                redirects[sid] = target
+                primary["doi"] = next(iter(keys))
+                change.update(type="merge_source_entry",
+                              after=dict(merged_into=target, doi=primary["doi"]))
+                reason = "%s → %s，登记关系与%s一致" % (
+                    change["before"]["id"], change["after"]["merged_into"],
+                    "DOI" if doi(item) else "标题，入口缺 DOI，沿用主记录 DOI")
+            else:
+                self.source_by_id[sid] = dict(item, review_status="pending")
+                change.update(type="defer_source_merge",
+                              after=dict(retained=[target, sid], primary_doi=primary.get("doi")))
+                reason = "%s 未合并，保留两条来源，%s" % (
+                    " 与 ".join(change["after"]["retained"]),
+                    "DOI 冲突" if len(keys)>1 else "身份依据不足")
+                pending.append(dict(request_id="R3", ref_id=sid, reason=reason))
+            change["reason"] = reason
+            changes.append(change)
+            self.log("R3 " + change["reason"])
 
         # R4 核对孔宽边界（PORE-CLASS）
         pc = keep.get("PORE-CLASS")
@@ -356,10 +382,11 @@ class Runner:
             terms.append(rec)
 
         evidence = []
-        used_sources = set()
+        used_sources = set(entries) - set(redirects)
         for t in terms:
-            evidence += self.evidence_for(t["evidence_ids"], [t["id"]])
-            used_sources.update(t["evidence_ids"])
+            refs = list(dict.fromkeys(redirects.get(k,k) for k in t["evidence_ids"]))
+            evidence += self.evidence_for(refs, [t["id"]])
+            used_sources.update(refs)
         sources = [self.source_by_id[s] for s in sorted(used_sources) if s in self.source_by_id]
         return self.finalize(terms, pending, sources, evidence, changes, legacy=lib)
 
@@ -375,19 +402,40 @@ class Runner:
         evidence = []
         used_sources = set()
 
+        def norm(value):
+            return "".join((value or "").casefold().split()).replace("／", "/")
+
+        def labels(term, lang):
+            return {norm(x) for x in [term[lang]] + term.get(lang + "_aliases", []) if x}
+
+        seen = set()
         for th in themes:
-            hint = (th["hint_en"] or "").lower()
-            match = None
-            for t in self.term_base:
-                en = t["en"].lower()
-                if hint and (hint == en or hint in en or en.split("/")[0].strip() in hint
-                             or hint in [a.lower() for a in t.get("en_aliases", [])]):
-                    match = t
-                    break
-            if match is None:
-                pending.append({"theme_id": th["theme_id"], "theme": th["theme"],
-                                "reason": "concept_mismatch：概念主题未匹配到已有词库"})
+            topic = norm(th["theme"])
+            if topic.endswith("分类"):
+                topic = topic[:-2]
+            parts = set(topic.split("/"))
+            zh = [t for t in self.term_base if topic in labels(t, "zh")
+                  or parts <= labels(t, "zh")]
+            hint = norm(th.get("hint_en"))
+            en = [t for t in self.term_base if hint and hint in labels(t, "en")]
+            def review(reason):
+                pending.append(dict(th, reason=reason, zh_candidates=[t["id"] for t in zh],
+                                    en_candidates=[t["id"] for t in en]))
+                self.log("待核「%s」%s" % (th["theme"], reason))
+            if len(zh) != 1:
+                review("中文主题未匹配或存在歧义，暂不建条")
                 continue
+            match = zh[0]
+            if match["id"] in seen:
+                review("主题重复，已建条 " + match["id"])
+                continue
+            seen.add(match["id"])
+            if not hint:
+                review("英文提示缺失，按中文主题建条")
+            elif len(en) != 1:
+                review("英文提示未精确匹配或存在歧义，按中文主题建条")
+            elif match != en[0]:
+                review("中英文提示冲突，保留中文主题对应条目，待核对英文")
             rec = self.term_to_record(match, origin="built_from_materials")
             terms.append(rec)
             evidence += self.evidence_for(match["evidence_ids"], [match["id"]])
@@ -415,6 +463,12 @@ class Runner:
         return out
 
     def finalize(self, terms, pending, sources, evidence, changes, legacy=None, extra_note=None):
+        for term in terms:
+            term["evidence_ids"] = [e["id"] for e in evidence if term["id"] in e["term_ids"] and e.get("id")]
+        for e in evidence:
+            if not e.get("id"):
+                pending.append(dict(ref_id=e["term_ids"], reason="来源卡缺失 " + e["source_id"]))
+        evidence = [e for e in evidence if e.get("id")]
         completed_at = utcnow()
         summary_lines = [
             "# %s 运行小结" % self.case_id,

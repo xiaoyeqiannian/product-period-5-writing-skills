@@ -24,17 +24,21 @@
   },
   {
     "request_id": "R3",
-    "type": "merge_source_entry",
     "field": "source",
     "before": {
       "id": "s09",
-      "url": "https://publications.iupac.org/pac/87/9/1051/"
+      "entry_type": "duplicate_entry",
+      "title": "Physisorption of gases, with special reference to the evaluation of surface area and pore size distribution (IUPAC Technical Report)",
+      "doi": "10.1515/pac-2014-1117",
+      "url": "https://publications.iupac.org/pac/87/9/1051/",
+      "note": "IUPAC.org Pure Appl. Chem. 存档入口（同一论文的重复登记）"
     },
+    "type": "merge_source_entry",
     "after": {
       "merged_into": "s04",
       "doi": "10.1515/pac-2014-1117"
     },
-    "reason": "同一 IUPAC(2015) 报告经不同入口重复登记，合并为一个来源并迁移关联"
+    "reason": "s09 → s04，登记关系与DOI一致"
   },
   {
     "request_id": "R4",
