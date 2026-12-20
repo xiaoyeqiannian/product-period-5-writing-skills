@@ -21,7 +21,11 @@
       ],
       "status": "collected",
       "review_status": "structure_checked",
-      "origin": "built_from_materials"
+      "origin": "built_from_materials",
+      "source_ids": [
+        "s01",
+        "s05"
+      ]
     },
     {
       "id": "PV",
@@ -37,11 +41,16 @@
       "definition": "单位质量固体材料内全部开孔（孔洞）的总体积，常用 cm³/g；由接近饱和相对压力（p/p0→1）处的氮吸附量按液态氮密度换算。",
       "usage_boundary": "只统计开孔；「总孔容」≠「微孔容」，需在条目中区分；不是 pore capacity/孔容量。",
       "evidence_ids": [
+        "ev-PV-s02",
         "ev-PV-s04"
       ],
       "status": "collected",
       "review_status": "structure_checked",
-      "origin": "built_from_materials"
+      "origin": "built_from_materials",
+      "source_ids": [
+        "s02",
+        "s04"
+      ]
     },
     {
       "id": "PSD",
@@ -62,7 +71,11 @@
       ],
       "status": "collected",
       "review_status": "structure_checked",
-      "origin": "built_from_materials"
+      "origin": "built_from_materials",
+      "source_ids": [
+        "s02",
+        "s06"
+      ]
     },
     {
       "id": "ISOTHERM",
@@ -81,7 +94,11 @@
       ],
       "status": "collected",
       "review_status": "structure_checked",
-      "origin": "built_from_materials"
+      "origin": "built_from_materials",
+      "source_ids": [
+        "s03",
+        "s04"
+      ]
     },
     {
       "id": "HYST",
@@ -101,7 +118,11 @@
       ],
       "status": "collected",
       "review_status": "structure_checked",
-      "origin": "built_from_materials"
+      "origin": "built_from_materials",
+      "source_ids": [
+        "s03",
+        "s04"
+      ]
     },
     {
       "id": "PORE-CLASS",
@@ -122,7 +143,11 @@
       ],
       "status": "collected",
       "review_status": "structure_checked",
-      "origin": "built_from_materials"
+      "origin": "built_from_materials",
+      "source_ids": [
+        "s03",
+        "s04"
+      ]
     }
   ],
   "pending": [],
@@ -218,15 +243,27 @@
       "full_text_status": "not_obtained"
     },
     {
+      "id": "ev-PV-s02",
+      "source_id": "s02",
+      "term_ids": [
+        "PV"
+      ],
+      "excerpt": "BJH 法：以 Kelvin 方程为基础，从氮吸附等温线（常取脱附支）逐段计算孔半径及其对应孔体积与孔面积，得到孔径分布。适用于介孔范围；微孔区不适用。",
+      "locator": "论文正文（方法「Computations from Nitrogen Isotherms」部分）；题录见 J. Am. Chem. Soc. 1951, 73(1), 373–380",
+      "excerpt_kind": "context_summary",
+      "reading_scope": "题录 + 公开摘要（DOI 10.1021/ja01145a126 可核验）；全文未取得，方法原理为整理者情境摘要（非逐字引文）",
+      "full_text_status": "not_obtained"
+    },
+    {
       "id": "ev-PV-s04",
       "source_id": "s04",
       "term_ids": [
         "PV"
       ],
-      "excerpt": "IUPAC（2015 更新）：物理吸附等温线分为 I~VI（含 Ia/Ib、IVa/IVb 亚型）；介孔材料 IV/V 型等温线的回滞环按形状分为 H1、H2(a)、H2(b)、H3、H4、H5 类型。",
-      "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类与滞后回环分类部分",
-      "excerpt_kind": "verbatim_standard_definition",
-      "reading_scope": "题录 + IUPAC(2015) 分类规范名（DOI 10.1515/pac-2014-1117 可核验）；全文未取得，分类口径为规范名复述",
+      "excerpt": "IUPAC(2015) 技术报告更新物理吸附数据报告规范：给出物理吸附等温线 I~VI 型（含 Ia/Ib、IVa/IVb 亚型）与介孔材料 IV/V 型回滞环 H1、H2(a)、H2(b)、H3、H4、H5 分类；总孔体积通常由相对压力接近 1 的吸附量评估，介孔孔径分布可用 BJH/DFT 等方法评估。",
+      "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类、回滞环分类与孔结构评估部分",
+      "excerpt_kind": "context_summary",
+      "reading_scope": "题录 + 公开摘要（OpenAlex 记录可核验）+ IUPAC(2015) 分类规范名整理；报告全文未取得，分类与评估口径为整理者情境摘要（非逐字引文）",
       "full_text_status": "not_obtained"
     },
     {
@@ -261,8 +298,8 @@
       ],
       "excerpt": "IUPAC 孔径（宽度）分类：微孔（micropores）宽度约小于 2 nm；介孔（mesopores）宽度约 2–50 nm；大孔（macropores）宽度约大于 50 nm。",
       "locator": "Sing et al. 1985, Pure Appl. Chem. 57(4) 603–619, 孔径分类（pore size classification）建议部分",
-      "excerpt_kind": "verbatim_standard_definition",
-      "reading_scope": "题录 + IUPAC 分类规范名（学界广泛一致引用，DOI 10.1351/pac198557040603 可核验）；全文未取得，数值口径（2/50 nm）为规范名复述",
+      "excerpt_kind": "context_summary",
+      "reading_scope": "题录 + IUPAC(1985) 分类规范名整理（学界广泛引用，DOI 10.1351/pac198557040603 可核验）；全文未取得，孔径分类数值口径为整理者情境摘要（非逐字引文）",
       "full_text_status": "not_obtained"
     },
     {
@@ -271,10 +308,10 @@
       "term_ids": [
         "ISOTHERM"
       ],
-      "excerpt": "IUPAC（2015 更新）：物理吸附等温线分为 I~VI（含 Ia/Ib、IVa/IVb 亚型）；介孔材料 IV/V 型等温线的回滞环按形状分为 H1、H2(a)、H2(b)、H3、H4、H5 类型。",
-      "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类与滞后回环分类部分",
-      "excerpt_kind": "verbatim_standard_definition",
-      "reading_scope": "题录 + IUPAC(2015) 分类规范名（DOI 10.1515/pac-2014-1117 可核验）；全文未取得，分类口径为规范名复述",
+      "excerpt": "IUPAC(2015) 技术报告更新物理吸附数据报告规范：给出物理吸附等温线 I~VI 型（含 Ia/Ib、IVa/IVb 亚型）与介孔材料 IV/V 型回滞环 H1、H2(a)、H2(b)、H3、H4、H5 分类；总孔体积通常由相对压力接近 1 的吸附量评估，介孔孔径分布可用 BJH/DFT 等方法评估。",
+      "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类、回滞环分类与孔结构评估部分",
+      "excerpt_kind": "context_summary",
+      "reading_scope": "题录 + 公开摘要（OpenAlex 记录可核验）+ IUPAC(2015) 分类规范名整理；报告全文未取得，分类与评估口径为整理者情境摘要（非逐字引文）",
       "full_text_status": "not_obtained"
     },
     {
@@ -285,8 +322,8 @@
       ],
       "excerpt": "IUPAC 孔径（宽度）分类：微孔（micropores）宽度约小于 2 nm；介孔（mesopores）宽度约 2–50 nm；大孔（macropores）宽度约大于 50 nm。",
       "locator": "Sing et al. 1985, Pure Appl. Chem. 57(4) 603–619, 孔径分类（pore size classification）建议部分",
-      "excerpt_kind": "verbatim_standard_definition",
-      "reading_scope": "题录 + IUPAC 分类规范名（学界广泛一致引用，DOI 10.1351/pac198557040603 可核验）；全文未取得，数值口径（2/50 nm）为规范名复述",
+      "excerpt_kind": "context_summary",
+      "reading_scope": "题录 + IUPAC(1985) 分类规范名整理（学界广泛引用，DOI 10.1351/pac198557040603 可核验）；全文未取得，孔径分类数值口径为整理者情境摘要（非逐字引文）",
       "full_text_status": "not_obtained"
     },
     {
@@ -295,10 +332,10 @@
       "term_ids": [
         "HYST"
       ],
-      "excerpt": "IUPAC（2015 更新）：物理吸附等温线分为 I~VI（含 Ia/Ib、IVa/IVb 亚型）；介孔材料 IV/V 型等温线的回滞环按形状分为 H1、H2(a)、H2(b)、H3、H4、H5 类型。",
-      "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类与滞后回环分类部分",
-      "excerpt_kind": "verbatim_standard_definition",
-      "reading_scope": "题录 + IUPAC(2015) 分类规范名（DOI 10.1515/pac-2014-1117 可核验）；全文未取得，分类口径为规范名复述",
+      "excerpt": "IUPAC(2015) 技术报告更新物理吸附数据报告规范：给出物理吸附等温线 I~VI 型（含 Ia/Ib、IVa/IVb 亚型）与介孔材料 IV/V 型回滞环 H1、H2(a)、H2(b)、H3、H4、H5 分类；总孔体积通常由相对压力接近 1 的吸附量评估，介孔孔径分布可用 BJH/DFT 等方法评估。",
+      "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类、回滞环分类与孔结构评估部分",
+      "excerpt_kind": "context_summary",
+      "reading_scope": "题录 + 公开摘要（OpenAlex 记录可核验）+ IUPAC(2015) 分类规范名整理；报告全文未取得，分类与评估口径为整理者情境摘要（非逐字引文）",
       "full_text_status": "not_obtained"
     },
     {
@@ -309,8 +346,8 @@
       ],
       "excerpt": "IUPAC 孔径（宽度）分类：微孔（micropores）宽度约小于 2 nm；介孔（mesopores）宽度约 2–50 nm；大孔（macropores）宽度约大于 50 nm。",
       "locator": "Sing et al. 1985, Pure Appl. Chem. 57(4) 603–619, 孔径分类（pore size classification）建议部分",
-      "excerpt_kind": "verbatim_standard_definition",
-      "reading_scope": "题录 + IUPAC 分类规范名（学界广泛一致引用，DOI 10.1351/pac198557040603 可核验）；全文未取得，数值口径（2/50 nm）为规范名复述",
+      "excerpt_kind": "context_summary",
+      "reading_scope": "题录 + IUPAC(1985) 分类规范名整理（学界广泛引用，DOI 10.1351/pac198557040603 可核验）；全文未取得，孔径分类数值口径为整理者情境摘要（非逐字引文）",
       "full_text_status": "not_obtained"
     },
     {
@@ -319,10 +356,10 @@
       "term_ids": [
         "PORE-CLASS"
       ],
-      "excerpt": "IUPAC（2015 更新）：物理吸附等温线分为 I~VI（含 Ia/Ib、IVa/IVb 亚型）；介孔材料 IV/V 型等温线的回滞环按形状分为 H1、H2(a)、H2(b)、H3、H4、H5 类型。",
-      "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类与滞后回环分类部分",
-      "excerpt_kind": "verbatim_standard_definition",
-      "reading_scope": "题录 + IUPAC(2015) 分类规范名（DOI 10.1515/pac-2014-1117 可核验）；全文未取得，分类口径为规范名复述",
+      "excerpt": "IUPAC(2015) 技术报告更新物理吸附数据报告规范：给出物理吸附等温线 I~VI 型（含 Ia/Ib、IVa/IVb 亚型）与介孔材料 IV/V 型回滞环 H1、H2(a)、H2(b)、H3、H4、H5 分类；总孔体积通常由相对压力接近 1 的吸附量评估，介孔孔径分布可用 BJH/DFT 等方法评估。",
+      "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类、回滞环分类与孔结构评估部分",
+      "excerpt_kind": "context_summary",
+      "reading_scope": "题录 + 公开摘要（OpenAlex 记录可核验）+ IUPAC(2015) 分类规范名整理；报告全文未取得，分类与评估口径为整理者情境摘要（非逐字引文）",
       "full_text_status": "not_obtained"
     }
   ],
@@ -330,9 +367,9 @@
   "run_log": {
     "case_id": "C02",
     "input": "Skill 建表能力｜公开任务复跑",
-    "input_path": "/Users/dp/Documents/ds/agent-workbench/works/product-m2612/writing/challenge-4ca18f1d/attempts/att-96bfa59c79/candidate/public-task/cases/C02/input.json",
-    "started_at": "2026-12-19T03:30:20+00:00",
-    "completed_at": "2026-12-19T03:30:20+00:00",
+    "input_path": "public-task/cases/C02/input.json",
+    "started_at": "2026-12-20T09:22:43+00:00",
+    "completed_at": "2026-12-20T09:22:43+00:00",
     "steps": [
       "读取 C02 任务：6 个概念主题 + 离线来源卡",
       "建表主题「比表面积」→ 比表面积 / specific surface area",

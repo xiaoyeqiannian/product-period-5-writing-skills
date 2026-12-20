@@ -1,14 +1,14 @@
 {
   "case_id": "C03",
   "input": "证据与维护能力｜来源核查与更新",
-  "input_path": "/Users/dp/Documents/ds/agent-workbench/works/product-m2612/writing/challenge-4ca18f1d/attempts/att-96bfa59c79/candidate/public-task/cases/C03/input.json",
-  "started_at": "2026-12-19T03:30:20+00:00",
-  "completed_at": "2026-12-19T03:30:20+00:00",
+  "input_path": "public-task/cases/C03/input.json",
+  "started_at": "2026-12-20T09:22:43+00:00",
+  "completed_at": "2026-12-20T09:22:43+00:00",
   "steps": [
     "读取维护请求 6 项 + 旧表 7 行",
     "执行 R2：合并重复词形",
     "执行 R1：核对孔容对应",
-    "R3 s09 → s04，登记关系与DOI一致",
+    "执行 R3：合并同一论文不同入口 s09 → s04",
     "执行 R4：核对孔宽边界",
     "执行 R5：新增/补齐 滞后回环",
     "执行 R6：记录未取得全文的影响"

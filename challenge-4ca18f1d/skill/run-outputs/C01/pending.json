@@ -6,6 +6,18 @@
     "reason": "location_unverified：来源 s05 全文未取得，整理者的情境摘要无逐字原文，精确页次/条款号待补证；概念为规范名保留"
   },
   {
+    "ref_id": "T2",
+    "zh": "孔容",
+    "en": "pore volume",
+    "reason": "location_unverified：来源 s02 全文未取得，整理者的情境摘要无逐字原文，精确页次/条款号待补证；概念为规范名保留"
+  },
+  {
+    "ref_id": "T2",
+    "zh": "孔容",
+    "en": "pore volume",
+    "reason": "location_unverified：来源 s04 全文未取得，整理者的情境摘要无逐字原文，精确页次/条款号待补证；概念为规范名保留"
+  },
+  {
     "ref_id": "T4",
     "zh": "孔径分布",
     "en": "pore size distribution",
@@ -16,5 +28,41 @@
     "zh": "孔径分布",
     "en": "pore size distribution",
     "reason": "location_unverified：来源 s06 全文未取得，整理者的情境摘要无逐字原文，精确页次/条款号待补证；概念为规范名保留"
+  },
+  {
+    "ref_id": "T5",
+    "zh": "吸附等温线",
+    "en": "adsorption isotherm",
+    "reason": "location_unverified：来源 s03 全文未取得，整理者的情境摘要无逐字原文，精确页次/条款号待补证；概念为规范名保留"
+  },
+  {
+    "ref_id": "T5",
+    "zh": "吸附等温线",
+    "en": "adsorption isotherm",
+    "reason": "location_unverified：来源 s04 全文未取得，整理者的情境摘要无逐字原文，精确页次/条款号待补证；概念为规范名保留"
+  },
+  {
+    "ref_id": "T6",
+    "zh": "滞后回环",
+    "en": "hysteresis loop",
+    "reason": "location_unverified：来源 s03 全文未取得，整理者的情境摘要无逐字原文，精确页次/条款号待补证；概念为规范名保留"
+  },
+  {
+    "ref_id": "T6",
+    "zh": "滞后回环",
+    "en": "hysteresis loop",
+    "reason": "location_unverified：来源 s04 全文未取得，整理者的情境摘要无逐字原文，精确页次/条款号待补证；概念为规范名保留"
+  },
+  {
+    "ref_id": "T7",
+    "zh": "微孔/介孔/大孔",
+    "en": "micropore / mesopore / macropore",
+    "reason": "location_unverified：来源 s03 全文未取得，整理者的情境摘要无逐字原文，精确页次/条款号待补证；概念为规范名保留"
+  },
+  {
+    "ref_id": "T7",
+    "zh": "微孔/介孔/大孔",
+    "en": "micropore / mesopore / macropore",
+    "reason": "location_unverified：来源 s04 全文未取得，整理者的情境摘要无逐字原文，精确页次/条款号待补证；概念为规范名保留"
   }
 ]

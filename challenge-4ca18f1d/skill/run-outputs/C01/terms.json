@@ -19,7 +19,11 @@
     ],
     "status": "collected",
     "review_status": "structure_checked",
-    "origin": "audited_existing"
+    "origin": "audited_existing",
+    "source_ids": [
+      "s01",
+      "s05"
+    ]
   },
   {
     "id": "T2",
@@ -35,12 +39,17 @@
     "definition": "单位质量固体材料内全部开孔（孔洞）的总体积，常用 cm³/g；由接近饱和相对压力（p/p0→1）处的氮吸附量按液态氮密度换算。",
     "usage_boundary": "只统计开孔；「总孔容」≠「微孔容」，需在条目中区分；不是 pore capacity/孔容量。",
     "evidence_ids": [
+      "ev-T2-s02",
       "ev-T2-s04",
       "e2"
     ],
     "status": "collected",
     "review_status": "structure_checked",
-    "origin": "audited_existing"
+    "origin": "audited_existing",
+    "source_ids": [
+      "s02",
+      "s04"
+    ]
   },
   {
     "id": "T4",
@@ -62,7 +71,11 @@
     ],
     "status": "collected",
     "review_status": "structure_checked",
-    "origin": "audited_existing"
+    "origin": "audited_existing",
+    "source_ids": [
+      "s02",
+      "s06"
+    ]
   },
   {
     "id": "T5",
@@ -82,7 +95,11 @@
     ],
     "status": "collected",
     "review_status": "structure_checked",
-    "origin": "audited_existing"
+    "origin": "audited_existing",
+    "source_ids": [
+      "s03",
+      "s04"
+    ]
   },
   {
     "id": "T6",
@@ -102,7 +119,11 @@
     ],
     "status": "collected",
     "review_status": "structure_checked",
-    "origin": "audited_existing"
+    "origin": "audited_existing",
+    "source_ids": [
+      "s03",
+      "s04"
+    ]
   },
   {
     "id": "T7",
@@ -123,6 +144,10 @@
     ],
     "status": "collected",
     "review_status": "structure_checked",
-    "origin": "audited_existing"
+    "origin": "audited_existing",
+    "source_ids": [
+      "s03",
+      "s04"
+    ]
   }
 ]
