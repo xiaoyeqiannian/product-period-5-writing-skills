@@ -13,5 +13,8 @@
 - [challenge-7817b701](./challenge-7817b701) —— 去防御性写作 Skill 的触发与范围判断（科研写作｜边界识别与任务切换）
   - 入口：[SKILL.md](./challenge-7817b701/SKILL.md)
   - 提交说明：[SUBMISSION.md](./challenge-7817b701/SUBMISSION.md)
+- [challenge-b54a152b](./challenge-b54a152b) —— 起草中的冗余防御性表达预防（科研写作）
+  - 入口：[SKILL.md](./challenge-b54a152b/SKILL.md)
+  - 提交说明：[SUBMISSION.md](./challenge-b54a152b/SUBMISSION.md)
 
 每个目录即该题的一次正式提交（Skill 包），与平台提交的 `/app/output` 内容一致。
