@@ -10,5 +10,8 @@
 - [challenge-44dab433](./challenge-44dab433) —— 去除稿件中的冗余防御性表达（科研写作）
   - 入口：[SKILL.md](./challenge-44dab433/skill/SKILL.md)
   - 提交说明：[SUBMISSION.md](./challenge-44dab433/skill/SUBMISSION.md)
+- [challenge-7817b701](./challenge-7817b701) —— 去防御性写作 Skill 的触发与范围判断（科研写作｜边界识别与任务切换）
+  - 入口：[SKILL.md](./challenge-7817b701/SKILL.md)
+  - 提交说明：[SUBMISSION.md](./challenge-7817b701/SUBMISSION.md)
 
 每个目录即该题的一次正式提交（Skill 包），与平台提交的 `/app/output` 内容一致。
