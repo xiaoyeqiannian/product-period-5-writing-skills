@@ -14,16 +14,12 @@
     "definition": "单位质量固体材料具有的总表面积，常用单位 m²/g；按 BET 法在相对压力约 0.05–0.35 区间由氮吸附单层饱和容量换算。",
     "usage_boundary": "只表征探针分子（N₂）可及的表面；对微孔材料 BET 结果可能偏低，须注明方法与测量条件。",
     "evidence_ids": [
-      "ev-T1-s01",
-      "ev-T1-s05"
+      "s01",
+      "s05"
     ],
     "status": "collected",
     "review_status": "structure_checked",
-    "origin": "audited_existing",
-    "source_ids": [
-      "s01",
-      "s05"
-    ]
+    "origin": "audited_existing"
   },
   {
     "id": "T2",
@@ -39,17 +35,11 @@
     "definition": "单位质量固体材料内全部开孔（孔洞）的总体积，常用 cm³/g；由接近饱和相对压力（p/p0→1）处的氮吸附量按液态氮密度换算。",
     "usage_boundary": "只统计开孔；「总孔容」≠「微孔容」，需在条目中区分；不是 pore capacity/孔容量。",
     "evidence_ids": [
-      "ev-T2-s02",
-      "ev-T2-s04",
-      "e2"
+      "s04"
     ],
     "status": "collected",
     "review_status": "structure_checked",
-    "origin": "audited_existing",
-    "source_ids": [
-      "s02",
-      "s04"
-    ]
+    "origin": "audited_existing"
   },
   {
     "id": "T4",
@@ -65,17 +55,12 @@
     "definition": "孔体积（或孔面积）随孔径的分布；气体吸附法在介孔区常用 BJH（Kelvin 方程）或密度泛函理论（DFT/NLDFT）计算。",
     "usage_boundary": "BJH 适用介孔；微孔区宜 DFT 或其他方法；脱附支与吸附支结果可不同，须注明所用支与方法。",
     "evidence_ids": [
-      "ev-T4-s02",
-      "ev-T4-s06",
-      "e1"
+      "s02",
+      "s06"
     ],
     "status": "collected",
     "review_status": "structure_checked",
-    "origin": "audited_existing",
-    "source_ids": [
-      "s02",
-      "s06"
-    ]
+    "origin": "audited_existing"
   },
   {
     "id": "T5",
@@ -89,17 +74,12 @@
     "definition": "恒定温度下，平衡吸附量随吸附质相对压力（或压力）变化的关系曲线；IUPAC 分为 I~VI 型（2015 更新含 Ia/Ib、IVa/IVb 亚型）。",
     "usage_boundary": "等温线类型与吸附剂孔结构/表面性质关联，是判读材料孔结构的第一手依据。",
     "evidence_ids": [
-      "ev-T5-s03",
-      "ev-T5-s04",
-      "e3"
+      "s03",
+      "s04"
     ],
     "status": "collected",
     "review_status": "structure_checked",
-    "origin": "audited_existing",
-    "source_ids": [
-      "s03",
-      "s04"
-    ]
+    "origin": "audited_existing"
   },
   {
     "id": "T6",
@@ -114,16 +94,12 @@
     "definition": "介孔材料 IV/V 型等温线上，因毛细凝聚与蒸发发生在不同相对压力，吸附支与脱附支不重合而形成的闭合环；IUPAC(2015) 分为 H1、H2(a)、H2(b)、H3、H4、H5。",
     "usage_boundary": "主要用于介孔形状/连通性判断；规范英文为 hysteresis loop（不是 lag loop）。",
     "evidence_ids": [
-      "ev-T6-s03",
-      "ev-T6-s04"
+      "s03",
+      "s04"
     ],
     "status": "collected",
     "review_status": "structure_checked",
-    "origin": "audited_existing",
-    "source_ids": [
-      "s03",
-      "s04"
-    ]
+    "origin": "audited_existing"
   },
   {
     "id": "T7",
@@ -139,15 +115,11 @@
     "definition": "IUPAC 按孔宽分类：微孔（micropore）<约 2 nm；介孔（mesopore）约 2–50 nm；大孔（macropore）>约 50 nm。",
     "usage_boundary": "口径为「孔宽（直径）」；「中孔」是介孔的旧称/非规范别名，建议统一为「介孔」；分类用于选择测定方法。",
     "evidence_ids": [
-      "ev-T7-s03",
-      "ev-T7-s04"
+      "s03",
+      "s04"
     ],
     "status": "collected",
     "review_status": "structure_checked",
-    "origin": "audited_existing",
-    "source_ids": [
-      "s03",
-      "s04"
-    ]
+    "origin": "audited_existing"
   }
 ]

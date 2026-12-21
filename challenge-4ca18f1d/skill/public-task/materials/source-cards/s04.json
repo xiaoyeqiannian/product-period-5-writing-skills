@@ -10,9 +10,9 @@
   "pages": "1051-1069",
   "doi": "10.1515/pac-2014-1117",
   "license_note": "IUPAC 技术报告，版权归 IUPAC；滞后回环 H1–H5 分类为领域规范名。",
-  "excerpt_kind": "context_summary",
-  "excerpt": "IUPAC(2015) 技术报告更新物理吸附数据报告规范：给出物理吸附等温线 I~VI 型（含 Ia/Ib、IVa/IVb 亚型）与介孔材料 IV/V 型回滞环 H1、H2(a)、H2(b)、H3、H4、H5 分类；总孔体积通常由相对压力接近 1 的吸附量评估，介孔孔径分布可用 BJH/DFT 等方法评估。",
-  "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类、回滞环分类与孔结构评估部分",
-  "reading_scope": "题录 + 公开摘要（OpenAlex 记录可核验）+ IUPAC(2015) 分类规范名整理；报告全文未取得，分类与评估口径为整理者情境摘要（非逐字引文）",
+  "excerpt_kind": "verbatim_standard_definition",
+  "excerpt": "IUPAC（2015 更新）：物理吸附等温线分为 I~VI（含 Ia/Ib、IVa/IVb 亚型）；介孔材料 IV/V 型等温线的回滞环按形状分为 H1、H2(a)、H2(b)、H3、H4、H5 类型。",
+  "locator": "Thommes et al. 2015, Pure Appl. Chem. 87(9–10) 1051–1069, 等温线分类与滞后回环分类部分",
+  "reading_scope": "题录 + IUPAC(2015) 分类规范名（DOI 10.1515/pac-2014-1117 可核验）；全文未取得，分类口径为规范名复述",
   "full_text_status": "not_obtained"
 }

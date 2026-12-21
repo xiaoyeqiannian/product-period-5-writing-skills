@@ -14,13 +14,13 @@
 - 正式术语表条目：6 条
 - 待补证条目：6 条
 - 修订/维护记录：11 条
-- 证据条目：12 条
+- 证据条目：11 条
 - 输入旧表：7 行（版本 legacy-v1）
 
 ## 修订/维护明细
 - R2(merge_duplicate)：孔容/孔体积为同一概念（pore volume），合并并保留稳定 ID
 - R1(verify_mapping)：孔容规范英文为 pore volume
-- R3(merge_source_entry)：同一论文不同入口（规范化 DOI 10.1515/pac-2014-1117 一致），合并到登记主记录 s04 并迁移关联
+- R3(merge_source_entry)：同一 IUPAC(2015) 报告经不同入口重复登记，合并为一个来源并迁移关联
 - R4(verify_boundary)：微孔 <约 2 nm、介孔 约 2–50 nm、大孔 >约 50 nm
 - R5(add_term)：补齐滞后回环规范英文与 H1–H5 分类依据
 - R6(document_access_limitation)：未取得来源全文，逐字短引文精确性受限，相关位置待补证

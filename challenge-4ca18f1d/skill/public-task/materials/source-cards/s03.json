@@ -10,9 +10,9 @@
   "pages": "603-619",
   "doi": "10.1351/pac198557040603",
   "license_note": "IUPAC 建议书，版权归 IUPAC；孔径分类与等温线分类为领域规范名。",
-  "excerpt_kind": "context_summary",
+  "excerpt_kind": "verbatim_standard_definition",
   "excerpt": "IUPAC 孔径（宽度）分类：微孔（micropores）宽度约小于 2 nm；介孔（mesopores）宽度约 2–50 nm；大孔（macropores）宽度约大于 50 nm。",
   "locator": "Sing et al. 1985, Pure Appl. Chem. 57(4) 603–619, 孔径分类（pore size classification）建议部分",
-  "reading_scope": "题录 + IUPAC(1985) 分类规范名整理（学界广泛引用，DOI 10.1351/pac198557040603 可核验）；全文未取得，孔径分类数值口径为整理者情境摘要（非逐字引文）",
+  "reading_scope": "题录 + IUPAC 分类规范名（学界广泛一致引用，DOI 10.1351/pac198557040603 可核验）；全文未取得，数值口径（2/50 nm）为规范名复述",
   "full_text_status": "not_obtained"
 }

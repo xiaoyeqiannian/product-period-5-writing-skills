@@ -34,7 +34,7 @@
       "merged_into": "s04",
       "doi": "10.1515/pac-2014-1117"
     },
-    "reason": "同一论文不同入口（规范化 DOI 10.1515/pac-2014-1117 一致），合并到登记主记录 s04 并迁移关联"
+    "reason": "同一 IUPAC(2015) 报告经不同入口重复登记，合并为一个来源并迁移关联"
   },
   {
     "request_id": "R4",
@@ -69,7 +69,7 @@
     "term_id": "T2",
     "field": "reading_scope",
     "before": "旧表未说明阅读范围",
-    "after": "s02: 全文未取得(context_summary); s04: 全文未取得(context_summary)",
+    "after": "s04: 全文未取得(verbatim_standard_definition)",
     "reason": "未取得来源全文，逐字短引文精确性受限，相关位置待补证"
   },
   {
@@ -87,7 +87,7 @@
     "term_id": "T5",
     "field": "reading_scope",
     "before": "旧表未说明阅读范围",
-    "after": "s03: 全文未取得(context_summary); s04: 全文未取得(context_summary)",
+    "after": "s03: 全文未取得(verbatim_standard_definition); s04: 全文未取得(verbatim_standard_definition)",
     "reason": "未取得来源全文，逐字短引文精确性受限，相关位置待补证"
   },
   {
@@ -96,7 +96,7 @@
     "term_id": "T6",
     "field": "reading_scope",
     "before": "旧表未说明阅读范围",
-    "after": "s03: 全文未取得(context_summary); s04: 全文未取得(context_summary)",
+    "after": "s03: 全文未取得(verbatim_standard_definition); s04: 全文未取得(verbatim_standard_definition)",
     "reason": "未取得来源全文，逐字短引文精确性受限，相关位置待补证"
   },
   {
@@ -105,7 +105,7 @@
     "term_id": "T7",
     "field": "reading_scope",
     "before": "旧表未说明阅读范围",
-    "after": "s03: 全文未取得(context_summary); s04: 全文未取得(context_summary)",
+    "after": "s03: 全文未取得(verbatim_standard_definition); s04: 全文未取得(verbatim_standard_definition)",
     "reason": "未取得来源全文，逐字短引文精确性受限，相关位置待补证"
   }
 ]

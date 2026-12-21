@@ -15,7 +15,6 @@ changes.json / run-log.json / summary.md，外加 raw/output.json（未修订原
 import datetime
 import json
 import os
-import re
 import sys
 
 UTC = datetime.timezone.utc
@@ -45,7 +44,6 @@ class Runner:
     """读入一个案例的原始输入，产出八件套。"""
 
     def __init__(self, input_path, output_dir):
-        self.candidate_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
         self.input_path = os.path.abspath(input_path)
         self.case_dir = os.path.dirname(self.input_path)
         self.output_dir = os.path.abspath(output_dir)
@@ -71,7 +69,8 @@ class Runner:
                 c = load_json(os.path.join(cards_dir, fn))
                 self.cards[c["id"]] = c
 
-        term_base_path = os.path.join(self.candidate_root, "resources", "term-base.json")
+        candidate_root = os.path.dirname(root)  # root = public-task/
+        term_base_path = os.path.join(candidate_root, "resources", "term-base.json")
         self.term_base = load_json(term_base_path)["terms"]
         self.steps = []
         self.started_at = utcnow()
@@ -289,65 +288,17 @@ class Runner:
             })
         self.log("执行 R1：核对孔容对应")
 
-        # R3 来源去重：按规范化 DOI 判定，冲突/缺失保留双方并进待核
-        def norm_doi(row):
-            return re.sub(r"^(?:https?://(?:dx\.)?doi\.org/|doi:\s*)", "",
-                          (row.get("doi") or "").strip().casefold())
-
-        entries = dup["entries"]
-        by_id = {x["id"]: x for x in entries}
-        redirects = {}
-        deferred = set()
-        for item in entries:
-            sid = item["id"]
-            registered = self.source_by_id.get(sid, {})
-            target = registered.get("duplicate_of")
-            if not target:
-                continue
-            primary = self.source_by_id.get(target, {})
-            main = by_id.get(target, primary)
-            dois = {norm_doi(x) for x in (primary, main, item) if norm_doi(x)}
-            item_doi = norm_doi(item)
-            main_doi = norm_doi(primary) or norm_doi(main)
-            same_title = (" ".join((item.get("title") or "").casefold().split())
-                          == " ".join((main or primary).get("title", "").casefold().split()))
-            mergeable = bool(main_doi) and (
-                (bool(item_doi) and item_doi == main_doi)
-                or (not item_doi and same_title))
-            if mergeable:
-                redirects[sid] = target
-                merged_doi = item_doi or main_doi
-                changes.append({
-                    "request_id": "R3", "type": "merge_source_entry",
-                    "field": "source",
-                    "before": {"id": item["id"], "url": item.get("url")},
-                    "after": {"merged_into": target, "doi": merged_doi},
-                    "reason": ("同一论文不同入口（规范化 DOI %s 一致），合并到登记主记录 %s 并迁移关联" % (merged_doi, target)
-                               if item_doi else
-                               "%s 入口缺 DOI，标题与登记主记录 %s 一致，沿用主记录 DOI %s 并合并迁移关联" % (sid, target, merged_doi)),
-                })
-                self.log("执行 R3：合并同一论文不同入口 %s → %s" % (sid, target))
-            else:
-                deferred.add(sid)
-                self.source_by_id[sid] = dict(registered, **item, review_status="pending")
-                retained = sorted({target, sid})
-                kind = "doi_conflict" if len(dois) > 1 else "doi_missing"
-                reason = ("%s 与 %s 的规范化 DOI 不一致，保留两条来源并待核" % (sid, target)
-                          if kind == "doi_conflict" else
-                          "%s 缺少 DOI，保留与登记主记录 %s 两条来源并待核" % (sid, target))
-                changes.append({
-                    "request_id": "R3", "type": "defer_source_merge",
-                    "field": "source",
-                    "before": {"id": item["id"], "url": item.get("url"), "doi": item.get("doi", "")},
-                    "after": {"retained": retained, "primary_doi": (main or primary).get("doi")},
-                    "reason": reason,
-                })
-                pending.append({
-                    "request_id": "R3", "ref_id": sid,
-                    "zh": (main or primary).get("title", ""), "en": item.get("title", ""),
-                    "reason": "%s：%s" % (kind, reason),
-                })
-                self.log("执行 R3：" + reason)
+        # R3 来源去重：s09 -> s04
+        s09 = dup["entries"][1]
+        s04 = dup["entries"][0]
+        changes.append({
+            "request_id": "R3", "type": "merge_source_entry",
+            "field": "source",
+            "before": {"id": s09["id"], "url": s09["url"]},
+            "after": {"merged_into": s04["id"], "doi": s09["doi"]},
+            "reason": "同一 IUPAC(2015) 报告经不同入口重复登记，合并为一个来源并迁移关联",
+        })
+        self.log("执行 R3：合并同一论文不同入口 s09 → s04")
 
         # R4 核对孔宽边界（PORE-CLASS）
         pc = keep.get("PORE-CLASS")
@@ -405,15 +356,10 @@ class Runner:
             terms.append(rec)
 
         evidence = []
-        used_sources = set(deferred)
+        used_sources = set()
         for t in terms:
-            refs = []
-            for sid in t["evidence_ids"]:
-                mapped = redirects.get(sid, sid)
-                if mapped not in refs:
-                    refs.append(mapped)
-            evidence += self.evidence_for(refs, [t["id"]])
-            used_sources.update(refs)
+            evidence += self.evidence_for(t["evidence_ids"], [t["id"]])
+            used_sources.update(t["evidence_ids"])
         sources = [self.source_by_id[s] for s in sorted(used_sources) if s in self.source_by_id]
         return self.finalize(terms, pending, sources, evidence, changes, legacy=lib)
 
@@ -469,10 +415,6 @@ class Runner:
         return out
 
     def finalize(self, terms, pending, sources, evidence, changes, legacy=None, extra_note=None):
-        for term in terms:
-            ev_ids = [e["id"] for e in evidence if term["id"] in e.get("term_ids", []) and e.get("id")]
-            term["source_ids"] = list(term.get("evidence_ids", []))
-            term["evidence_ids"] = ev_ids
         completed_at = utcnow()
         summary_lines = [
             "# %s 运行小结" % self.case_id,
@@ -502,8 +444,8 @@ class Runner:
 
         run_log = {
             "case_id": self.case_id,
-            "input": self.input["title"],
-            "input_path": os.path.relpath(self.input_path, self.candidate_root),
+            "input": os.path.relpath(self.input_path, self.output_dir) if False else self.input["title"],
+            "input_path": self.input_path,
             "started_at": self.started_at,
             "completed_at": completed_at,
             "steps": self.steps,

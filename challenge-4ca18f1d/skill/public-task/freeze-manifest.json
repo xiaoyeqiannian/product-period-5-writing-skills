@@ -62,13 +62,13 @@
     },
     {
       "path": "materials/source-cards/s03.json",
-      "sha256": "5eb1e4744fb41383e5c01c2527c9bbc22251a50f1034e7cd57bff372c26fa01a",
-      "bytes": 1192
+      "sha256": "dd4d866a8327c8ceae0a69512f614652ca58b8a312a11aa3616db87652f0c627",
+      "bytes": 1172
     },
     {
       "path": "materials/source-cards/s04.json",
-      "sha256": "d69eb0420a967030bf161414ac6c0ae9ec8d17aff4067830955f1af206ddcf84",
-      "bytes": 1332
+      "sha256": "1084a3f2411bceb674ceb85fabcc52f25d54811eac4629aac363a14c45367168",
+      "bytes": 1149
     },
     {
       "path": "materials/source-cards/s05.json",
@@ -105,6 +105,5 @@
       "sha256": "5b7569b81ca83fb6caf49941956d8c30b00c86d713e7de7c76641f25b16ff4c9",
       "bytes": 999
     }
-  ],
-  "revision_note": "2026-12-20: s03/s04 excerpt_kind 改为 context_summary（非逐字），s04 补孔结构评估情境摘要；其余冻结文件不变。"
+  ]
 }

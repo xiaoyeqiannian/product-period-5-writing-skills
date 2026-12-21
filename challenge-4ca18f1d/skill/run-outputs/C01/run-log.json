@@ -1,9 +1,9 @@
 {
   "case_id": "C01",
   "input": "术语积累成果｜提交表评审（既有词库核对）",
-  "input_path": "public-task/cases/C01/input.json",
-  "started_at": "2026-12-20T09:22:43+00:00",
-  "completed_at": "2026-12-20T09:22:43+00:00",
+  "input_path": "/Users/dp/Documents/ds/agent-workbench/works/product-m2612/writing/challenge-4ca18f1d/attempts/att-fba65f5622/candidate/public-task/cases/C01/input.json",
+  "started_at": "2026-12-16T19:12:37+00:00",
+  "completed_at": "2026-12-16T19:12:37+00:00",
   "steps": [
     "读取既有词库 7 行（legacy-v1）",
     "核对 T1（比表面积 / specific surface area）→ 修订 definition,evidence_ids",
