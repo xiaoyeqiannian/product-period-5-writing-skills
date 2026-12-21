@@ -1,104 +1,81 @@
-# Minimal synthetic call example
+# 最小调用示例（合成示例，非正式案例或基准分数）
 
-This is an interface example only. The case, material, and illustrative output below are synthetic and are **not** a formal evaluation case, a prepared answer, or a benchmark result.
+以下输入与输出均为**示例**，用于说明接口与完整流程；不是平台固定案例，也不是官方评分结果。
 
-## 1. Synthetic input
+## 示例输入
 
-`/input/case.json`:
+`/input/case.json`
 
 ```json
 {
-  "case_id": "SYNTHETIC-DEMO-001",
-  "task_instruction": "Write a short Results section and include an evidence-to-source map.",
+  "case_id": "demo-001",
   "output_contract": {
-    "case_id": "verbatim case identifier",
-    "deliverable": "editable manuscript (`manuscript.md`)",
-    "preserved_facts": "values, units, conditions, and terms unchanged from supplied materials",
-    "evidence_map": "key claims mapped to source locators",
-    "change_log": "actions, reasons, human-confirmation items, and unresolved issues"
+    "deliverable": "manuscript.md",
+    "preserved_facts": []
   }
 }
 ```
 
-`/input/materials/notes.md` (synthetic):
+`/input/task.md`
 
 ```text
-Group A: 12 participants, mean change -2.4 mmHg (SD 1.1).
-Group B: 10 participants, mean change -1.6 mmHg (SD 1.3).
-The difference between groups was not statistically significant (p = 0.14).
+Write a short results paragraph from the supplied notes.
+Deliver manuscript.md and result.json.
 ```
 
-`/input/task.md` (synthetic):
+`/input/materials/notes.md`
 
 ```text
-Draft a concise Results section from the supplied notes. Do not claim a between-group difference or a causal effect. Deliver manuscript.md, evidence-map.json, change-log.json, and result.json under /app/output.
+Group A: n=12, mean 5.2 MPa.
+Group B: n=12, mean 6.4 MPa.
 ```
 
-## 2. Invocation
-
-Install the skill directory as `/skills/weekly-skill` and run:
+## 调用
 
 ```bash
-python3 /skills/weekly-skill/scripts/index_materials.py \
-  --materials /input --out /app/work/materials-index.json
-
 python3 /skills/weekly-skill/scripts/audit_delivery.py \
   --case /input/case.json \
-  --task /input/task.md \
   --output /app/output \
   --materials /input \
   --report /app/output/delivery-audit.json
 ```
 
-## 3. Illustrative output (synthetic)
+## 示意输出
 
-`/app/output/manuscript.md` (excerpt):
+`/app/output/manuscript.md`
 
-```markdown
-# Results
-
-In Group A (n = 12), the mean change was -2.4 mmHg (SD 1.1); in Group B (n = 10), it was -1.6 mmHg (SD 1.3). The between-group difference was not statistically significant (p = 0.14). These data do not establish equivalence or a causal effect of either condition.
+```text
+Group A had n=12 and mean 5.2 MPa; Group B had n=12 and mean 6.4 MPa.
 ```
 
-`/app/output/evidence-map.json` (excerpt):
+`/app/output/evidence-map.json`
 
 ```json
 {
   "claims": [
     {
       "evidence_id": "E001",
-      "manuscript_locator": "Results, sentence 1",
-      "claim": "In Group A (n = 12), the mean change was -2.4 mmHg (SD 1.1); in Group B (n = 10), it was -1.6 mmHg (SD 1.3).",
+      "manuscript_locator": "sentence 1",
+      "claim": "Group A n=12 mean 5.2 MPa; Group B n=12 mean 6.4 MPa.",
       "source_file": "materials/notes.md",
       "source_locator": "lines 1-2",
       "support_type": "direct",
-      "derivation": "",
-      "verification": "confirmed"
-    },
-    {
-      "evidence_id": "E002",
-      "manuscript_locator": "Results, sentence 2",
-      "claim": "The between-group difference was not statistically significant (p = 0.14).",
-      "source_file": "materials/notes.md",
-      "source_locator": "line 3",
-      "support_type": "direct",
-      "derivation": "",
       "verification": "confirmed"
     }
   ]
 }
 ```
 
-`/app/output/change-log.json` (excerpt):
+`/app/output/change-log.json`
 
 ```json
 {
   "changes": [
     {
-      "action": "Drafted Results section from supplied notes",
-      "reason": "Task requests a concise Results section",
+      "action": "Wrote results paragraph",
+      "reason": "Requested deliverable",
       "location": "manuscript.md",
-      "evidence_ids": ["E001", "E002"]
+      "evidence_ids": ["E001"]
     }
   ],
   "human_confirmation": [],
@@ -106,20 +83,33 @@ In Group A (n = 12), the mean change was -2.4 mmHg (SD 1.1); in Group B (n = 10)
 }
 ```
 
-`/app/output/result.json` (excerpt):
+`/app/output/result.json`
 
 ```json
 {
-  "case_id": "SYNTHETIC-DEMO-001",
+  "case_id": "demo-001",
   "deliverable": "manuscript.md",
-  "preserved_facts": ["Group A n = 12, mean -2.4 mmHg (SD 1.1)", "Group B n = 10, mean -1.6 mmHg (SD 1.3)", "p = 0.14, not statistically significant"],
+  "preserved_facts": [],
   "evidence_map": "evidence-map.json",
   "change_log": "change-log.json",
-  "status": "complete",
-  "sources": ["materials/notes.md, lines 1-3"],
-  "uncertainty": ["Synthetic demo only; no source conflict reported."],
-  "audit_warning_reviews": {}
+  "status": "partial",
+  "sources": ["materials/notes.md"],
+  "uncertainty": ["Synthetic example; no inference beyond supplied means."]
 }
 ```
 
-The illustrative report prints `"ok": true` with empty errors. In a real case, any warning in `delivery-audit.json` must be reviewed and keyed by its exact string in `result.json` before claiming `status: "complete"`.
+`/app/output/delivery-audit.json`（示例运行结果）
+
+```json
+{
+  "ok": true,
+  "case_id": "demo-001",
+  "status": "partial",
+  "deliverable": "/app/output/manuscript.md",
+  "errors": [],
+  "warnings": [],
+  "note": "Numeric matching is only a review prompt, not factual validation. Verify object, unit, claim, and source context independently."
+}
+```
+
+负向示例：若把 `manuscript.md` 清空，同一命令返回 `ok: false`，`errors` 包含 `editable deliverable is empty or unreadable`。
