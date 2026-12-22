@@ -3,6 +3,9 @@
 本仓库收录「玻尔 AI 产品挑战赛」2026-12 月赛（第 5 期）学术写作（writing）赛道的参赛 Skill 作品。
 
 ## 作品目录
+- [challenge-ai-e194e609](./challenge-ai-e194e609) —— AI 特征如何改得更好（科研写作｜保真改写）
+  - 入口：[SKILL.md](./challenge-ai-e194e609/skill/SKILL.md)
+  - 提交说明：[SUBMISSION.md](./challenge-ai-e194e609/skill/SUBMISSION.md)
 
 - [challenge-4ca18f1d](./challenge-4ca18f1d) —— 专业领域中英术语库建设（多孔材料气体吸附与孔结构表征）
   - 入口：[SKILL.md](./challenge-4ca18f1d/skill/SKILL.md)
