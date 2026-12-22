@@ -14,7 +14,7 @@ import subprocess
 import sys
 import time
 
-VERSION = "3.0.0"
+VERSION = "2.0.0"
 TEXT_SUFFIXES = {".tex", ".bib", ".cls", ".sty", ".bst", ".cfg", ".def", ".md", ".txt"}
 SKIP = {".git", "__pycache__", ".venv", "node_modules"}
 ENGINES = ("pdflatex", "xelatex", "lualatex", "tectonic")

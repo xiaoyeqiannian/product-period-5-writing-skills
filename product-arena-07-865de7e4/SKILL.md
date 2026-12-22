@@ -1,11 +1,11 @@
 ---
 name: latex-evidence-build
-description: Write, repair, and compile editable LaTeX projects against supplied scientific sources and templates, with file-and-line diagnostics, reference convergence, source mapping, numeric-fidelity review, recorded-input delivery, optional verified font substitution, and reproducible build evidence. Use for LaTeX manuscripts, equations, tables, citations, template migration, or compilation failures.
+description: Write, repair, and compile editable LaTeX projects against supplied scientific sources and templates, with file-and-line diagnostics, reference convergence, source mapping, and reproducible build evidence. Use for LaTeX manuscripts, equations, tables, citations, template migration, or compilation failures.
 ---
 
 # LaTeX evidence build
 
-Version 3.0.0. Deliver the requested editable manuscript plus a verified PDF, preserving scientific meaning and the provided template. A compiler exit code alone does not prove correctness. This skill combines targeted editing with a bounded build and an evidence ledger; it does not automatically rewrite scientific content.
+Deliver the requested editable manuscript plus a verified PDF, preserving scientific meaning and the provided template. A compiler exit code alone does not prove correctness. This skill combines targeted editing with a bounded build and an evidence ledger; it does not automatically rewrite scientific content.
 
 ## Start with the actual case
 
@@ -29,8 +29,6 @@ The scanner is a literal-command heuristic, not a TeX interpreter. Confirm its s
 
 Create `/app/output/source-map.json`: one entry per changed scientific claim, parameter, equation, table or figure and citation, with output location, original path and line/page/table/cell, exact source value/text, transformation and verification status. Capture numeric value, sign, precision, unit, uncertainty and row/column identity together. Classify each change as formatting, syntax, factual correction supported by source, or unresolved conflict. For unchanged scientific content, record the retained source sections and review changed surrounding context.
 
-For changed quantities, transcribe the original and draft independently to two UTF-8 files with one unique label per line and one quantity per line, for example `S041 & 1681` or `Control mass = 1.20 mg`. Run `python3 scripts/quantities.py original.txt draft.txt` from the skill directory and inspect every reported field against the source. The comparator checks sign, value, exponent and unit by label, so two values exchanged between rows are still reported; it rejects duplicate labels, unsupported lines and unbalanced `$`, normalises typographic variants such as minus signs and micro symbols, and exits 0 (same), 1 (differences) or 2 (cannot compare). It never extracts text automatically from a PDF: verify transcription completeness, complex units, uncertainty and equation syntax in the source, log and rendered PDF. See [references/numeric-fidelity.md](references/numeric-fidelity.md).
-
 Apply the smallest justified repair. Read [references/repair-guide.md](references/repair-guide.md) for relevant error families, mathematics, table and bibliography checks. Keep the supplied template and bibliography backend. Never change the document class, scientific value or equation meaning just to compile. Mark missing facts visibly as unresolved when a partial manuscript is useful, and enumerate them in the JSON. Avoid silent placeholders or fabricated references.
 
 ## Build loop
@@ -49,8 +47,6 @@ Use a new, empty build directory for each repair. The tool disables shell escape
 
 Read **all classified diagnostics and the complete relevant log context**. Fix the earliest causal error, then rebuild to expose remaining independent errors. Limit repair attempts to three targeted rounds before saving an honest partial result; do not waste the case budget on blind recompilation. Missing class/package/font is an environment or material blocker, not permission to substitute a template. Record missing filenames, tool versions, attempted commands and the required remedy.
 
-If a required font family is unavailable and the task explicitly permits substitution, a missing bold/italic face can fail a long table even though regular text compiles. Use `scripts/family.py` to probe four actual faces in clean Tectonic directories, then insert the returned declarations into the working copy only and verify `pdffonts` plus rendered headings. A probe that embeds four faces does not prove every requested glyph is covered; disclose the installed fonts and never distribute system font files or silently replace a mandated font. See [references/font-substitution.md](references/font-substitution.md).
-
 `compiled` means syntactic compilation and reference checks passed, **not** scientific/layout success. `needs_review` retains a PDF but includes unresolved references, duplicate labels, missing glyphs, overflow, or convergence problems. `failed` is an executed unsuccessful build; `blocked` is a missing prerequisite. Never present a stale PDF as current success.
 
 ## Final inspection and delivery
@@ -67,14 +63,10 @@ python3 /skills/weekly-skill/scripts/latex_audit.py diff \
 ```
 
 The numeric inventory flags candidates; it cannot prove semantic equivalence or distinguish a physical value from an equation number. Review each changed fact using the source map. The script reports added/deleted files and hash changes, including non-text figures; it does not compare unrelated template assets as if they were scientific facts.
-5. Preserve editable `.tex`, bibliography, custom template and figures with valid relative paths. When Tectonic's `--makefile-rules deps.mk` recorded actual inputs, record it in a **disposable copy without `--outdir`** (Tectonic 0.17 can record `OUTDIR/<relative-input>` for `\input` when `--outdir` is used, even though the file was read from the project), inspect it, then run `python3 scripts/inputs.py <project> <new-delivery-dir>` to copy only those inputs and write `delivery-manifest.json` inside the new directory. `--deps-file` may point elsewhere only after verifying its paths resolve to real project inputs. External installed fonts must not be redistributed; pass `--omit-prefix` for an explicit system-font directory and disclose that environment dependency in `BUILD.md` and the manifest. The helper fails closed rather than silently dropping a dependency. Include a `BUILD.md` with actual engine/distribution and package/font versions or hashes, exact command/cwd, pass count and remaining assumptions. Rebuild from a fresh directory (ideally only the delivered files) and compare PDF text/page count; byte identity may differ due to timestamps/font metadata. Do not claim byte reproducibility without testing it. See [references/dependency-delivery.md](references/dependency-delivery.md).
+5. Preserve editable `.tex`, bibliography, custom template and figures with valid relative paths. Include a `BUILD.md` with actual engine/distribution and package/font versions or hashes, exact command/cwd, pass count and remaining assumptions. Rebuild from a fresh directory when practical and compare PDF text/page count; byte identity may differ due to timestamps/font metadata. Do not claim byte reproducibility without testing it.
 6. Finish `result.json`, retaining **all original output_contract fields and case_id**, with actual artifact paths, honest status, source mapping, change records, uncertainty, unmet requirements and evidence locations. Validate JSON syntax and verify that every referenced artifact exists. If the contract does not define these fields, add `status`, `artifacts`, `sources`, `changes`, `uncertainty`, `checks`, `build`. A source cited in prose must also be locatable in the ledger.
 
 Save useful artifacts even if compilation is blocked. Distinguish `not_run` from `failed`, and manual review from automated checks. No benchmark scores or official-case outcomes are asserted by this skill; platform evaluation supplies those independently.
-
-## Reproducible delivery helpers
-
-The helper scripts are optional, standard-library-only tools; the core build and audit workflow still works without them. `family.py` (font substitution), `inputs.py` (recorded-input delivery) and `quantities.py` (row-anchored numeric comparison) are documented with exact boundaries in [references/font-substitution.md](references/font-substitution.md), [references/dependency-delivery.md](references/dependency-delivery.md) and [references/numeric-fidelity.md](references/numeric-fidelity.md). Their tests and a runnable synthetic example are described in [references/usage.md](references/usage.md) and [examples/minimal-example.md](examples/minimal-example.md). A passing helper check is evidence for that specific check, not proof of template compliance, scientific correctness or overall runtime success.
 
 ## Check the delivered interface
 

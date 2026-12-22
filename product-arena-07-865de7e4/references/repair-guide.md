@@ -9,7 +9,7 @@ Use only the applicable rows. Read the actual command definition, template and l
 | Option clash | Class options and earlier package load, `.log` file list | Consolidate options before first load or use documented class interface | Verify all dependent features |
 | Missing `$`, runaway argument, extra `}` | Preceding lines, unmatched delimiters, percent comments | Repair structure, preserve subscripts and scientific expressions | Compile, compare complete expression |
 | Extra alignment tab | Actual tabular column specification and `multicolumn` span, literal ampersands | Escape prose `&` or restore intended cells; never discard a data column | Check row/cell matrix against source |
-| Unicode/font failure | Required engine, font availability via `fc-match`, actual font metadata, first failed face in log | Use specified compatible engine/font; when substitution is explicitly permitted, probe a complete family (`scripts/family.py`) and insert only into the working copy; unsupported substitutions need disclosure | Missing-character log + `pdffonts` + rendered glyph check |
+| Unicode/font failure | Required engine, font availability via `fc-match`, actual font metadata | Use specified compatible engine/font; unsupported substitutions need disclosure | Missing-character log + rendered glyph check |
 | Undefined citation | Key spelling/case, `.bib` presence, BibTeX vs biblatex backend | Correct known key; run required backend; missing entries remain unresolved | Final log and bibliography content |
 | Undefined/duplicate reference | `label` positions, included files, repeated IDs | Place figure/table label after caption, disambiguate intentional distinct objects and update uses | Clean build through convergence, inspect resolved numbers |
 | Overfull box | Exact line/page/float, column widths and longest unbreakable segment | Reflow text, wrap text columns, use justified line breaks, split table when allowed | Render the page and inspect neighboring floats |
@@ -24,8 +24,6 @@ For tables, first recover the full data matrix, units and footnotes. `tabularx` 
 For figures, keep supplied image data. Check aspect ratio, vector quality, image bounding box, legends, axis units and caption. Every figure must be referenced and numbered as required. A new figure needs actual source data and documented transformation; no synthetic scientific substitute.
 
 For bibliography, do not mix natbib and biblatex without documented template support. Follow the original `.bst` or biblatex style, sorting and backend. BibTeX sequence is engine → bibtex → engine → engine (more if auxiliary state changes); biblatex commonly uses biber. A `.bbl` can be intentional when the original `.bib` is unavailable; preserve it and disclose limits. Citation key existence is not evidence that a claim is supported. Missing metadata remains missing.
-
-For changed numbers, couple source location, row/column identity, value, sign, precision, exponent and unit; compare independent transcriptions with `scripts/quantities.py`, then confirm the rendered PDF (see [numeric-fidelity.md](numeric-fidelity.md)). For Tectonic projects, deliver the compiler-recorded inputs (`scripts/inputs.py`) and rebuild from the delivered copy (see [dependency-delivery.md](dependency-delivery.md)).
 
 ## Evidence and scope
 
