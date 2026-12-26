@@ -216,7 +216,13 @@ def choose_engine(project, main, inspection, requested):
         return wanted, "main-file magic comment"
     names = {i["value"] for i in inspection["packages"] + inspection["classes"]}
     if names & {"fontspec", "unicode-math", "xeCJK", "ctex", "ctexart", "ctexbook", "ctexrep"}:
-        return ("xelatex" if shutil.which("xelatex") else "lualatex" if shutil.which("lualatex") else "xelatex"), "Unicode font/class heuristic; confirm with template"
+        # Unicode font/class documents need a XeTeX/LuaTeX backend. Prefer the native
+        # xelatex/lualatex engines, then Tectonic (the XeTeX engine) as the sole-available
+        # fallback so an installed Unicode-capable engine is never skipped for a missing one.
+        for engine in ("xelatex", "lualatex", "tectonic"):
+            if shutil.which(engine):
+                return engine, "Unicode font/class heuristic; confirm with template"
+        return "xelatex", "Unicode font/class heuristic; confirm with template"
     for engine in ENGINES:
         if shutil.which(engine):
             return engine, "first available engine; confirm template requirements"
